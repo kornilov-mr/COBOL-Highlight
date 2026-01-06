@@ -1,0 +1,31 @@
+<!-- Plugin Configuration File: https://plugins.jetbrains.com/docs/intellij/plugin-configuration-file.html -->
+<idea-plugin>
+    <!-- Unique identifier of the plugin. It should be FQN, cannot be changed between the plugin versions. -->
+    <id>com.example.simple1</id>
+
+    <name>COBOLHighlight</name>
+
+    <vendor url="https://github.com/kornilov-mr">Maksim Kornilov</vendor>
+
+    <description><![CDATA[
+       Plugin that provides highlight support for COBOL code
+    ]]></description>
+
+    <depends>com.intellij.modules.platform</depends>
+
+    <resource-bundle>messages.MyMessageBundle</resource-bundle>
+    <extensions defaultExtensionNs="com.intellij">
+        <fileType
+                name="COBOL FILE"
+                implementationClass="org.intellij.sdk.language.CobolFileType"
+                fieldName="INSTANCE"
+                language="COBOL"
+                extensions="cob;clb;cobol"/>
+        <lang.parserDefinition
+                language="COBOL"
+                implementationClass="org.intellij.sdk.language.CobolParserDefinition"/>
+        <lang.syntaxHighlighterFactory
+                language="COBOL"
+                implementationClass="org.intellij.sdk.language.CobolSyntaxHighlighterFactory"/>
+    </extensions>
+</idea-plugin>

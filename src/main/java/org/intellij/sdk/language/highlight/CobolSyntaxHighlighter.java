@@ -1,4 +1,4 @@
-package org.intellij.sdk.language;
+package org.intellij.sdk.language.highlight;
 
 import com.intellij.lexer.Lexer;
 import com.intellij.openapi.editor.DefaultLanguageHighlighterColors;
@@ -7,6 +7,7 @@ import com.intellij.openapi.editor.colors.TextAttributesKey;
 import com.intellij.openapi.fileTypes.SyntaxHighlighterBase;
 import com.intellij.psi.TokenType;
 import com.intellij.psi.tree.IElementType;
+import org.intellij.sdk.language.CobolLexerAdapter;
 import org.intellij.sdk.language.psi.CobolTypes;
 import org.jetbrains.annotations.NotNull;
 
@@ -16,7 +17,7 @@ import java.util.List;
 
 import static com.intellij.openapi.editor.colors.TextAttributesKey.createTextAttributesKey;
 
-public class COBOLSyntaxHighlighter extends SyntaxHighlighterBase {
+public class CobolSyntaxHighlighter extends SyntaxHighlighterBase {
 
     public static final TextAttributesKey KEYWORD = createTextAttributesKey("KEYWORD", DefaultLanguageHighlighterColors.KEYWORD);
     public static final TextAttributesKey USER_DEFINED_WORD = createTextAttributesKey("KEYWORD", DefaultLanguageHighlighterColors.STRING);
@@ -35,7 +36,7 @@ public class COBOLSyntaxHighlighter extends SyntaxHighlighterBase {
 
     public final List<IElementType> keywordTokens;
 
-    public COBOLSyntaxHighlighter() {
+    public CobolSyntaxHighlighter() {
         this.keywordTokens = new ArrayList<>();
 
         Field[] fields = CobolTypes.class.getFields();

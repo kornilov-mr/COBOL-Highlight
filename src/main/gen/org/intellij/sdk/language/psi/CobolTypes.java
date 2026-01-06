@@ -4,7 +4,7 @@ package org.intellij.sdk.language.psi;
 import com.intellij.psi.tree.IElementType;
 import com.intellij.psi.PsiElement;
 import com.intellij.lang.ASTNode;
-import org.intellij.sdk.language.CobolElementType;
+import org.intellij.sdk.language.parser.CobolElementType;
 import org.intellij.sdk.language.CobolTokenType;
 import org.intellij.sdk.language.psi.impl.*;
 

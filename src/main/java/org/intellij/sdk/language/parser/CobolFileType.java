@@ -1,6 +1,8 @@
-package org.intellij.sdk.language;
+package org.intellij.sdk.language.parser;
 
 import com.intellij.openapi.fileTypes.LanguageFileType;
+import org.intellij.sdk.language.CobolLanguage;
+import org.intellij.sdk.language.file.CobolIcons;
 import org.jetbrains.annotations.NotNull;
 
 import javax.swing.*;

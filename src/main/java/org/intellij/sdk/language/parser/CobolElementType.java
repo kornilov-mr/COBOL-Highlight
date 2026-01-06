@@ -1,6 +1,7 @@
-package org.intellij.sdk.language;
+package org.intellij.sdk.language.parser;
 
 import com.intellij.psi.tree.IElementType;
+import org.intellij.sdk.language.CobolLanguage;
 import org.jetbrains.annotations.NonNls;
 import org.jetbrains.annotations.NotNull;
 

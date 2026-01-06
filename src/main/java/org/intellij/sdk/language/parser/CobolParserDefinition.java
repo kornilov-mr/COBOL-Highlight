@@ -1,4 +1,4 @@
-package org.intellij.sdk.language;
+package org.intellij.sdk.language.parser;
 
 import com.intellij.lang.ASTNode;
 import com.intellij.lang.ParserDefinition;
@@ -10,7 +10,10 @@ import com.intellij.psi.PsiElement;
 import com.intellij.psi.PsiFile;
 import com.intellij.psi.tree.IFileElementType;
 import com.intellij.psi.tree.TokenSet;
-import org.intellij.sdk.language.parser.CobolParser;
+import org.intellij.sdk.language.CobolLanguage;
+import org.intellij.sdk.language.CobolLexerAdapter;
+import org.intellij.sdk.language.CobolTokenSets;
+import org.intellij.sdk.language.file.CobolFile;
 import org.intellij.sdk.language.psi.CobolTypes;
 import org.jetbrains.annotations.NotNull;
 

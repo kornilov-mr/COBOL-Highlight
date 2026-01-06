@@ -1,8 +1,10 @@
-package org.intellij.sdk.language;
+package org.intellij.sdk.language.file;
 
 import com.intellij.extapi.psi.PsiFileBase;
 import com.intellij.openapi.fileTypes.FileType;
 import com.intellij.psi.FileViewProvider;
+import org.intellij.sdk.language.parser.CobolFileType;
+import org.intellij.sdk.language.CobolLanguage;
 import org.jetbrains.annotations.NotNull;
 
 public class CobolFile extends PsiFileBase {

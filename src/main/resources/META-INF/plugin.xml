@@ -17,15 +17,15 @@
     <extensions defaultExtensionNs="com.intellij">
         <fileType
                 name="COBOL FILE"
-                implementationClass="org.intellij.sdk.language.CobolFileType"
+                implementationClass="org.intellij.sdk.language.parser.CobolFileType"
                 fieldName="INSTANCE"
                 language="COBOL"
                 extensions="cob;clb;cobol"/>
         <lang.parserDefinition
                 language="COBOL"
-                implementationClass="org.intellij.sdk.language.CobolParserDefinition"/>
+                implementationClass="org.intellij.sdk.language.parser.CobolParserDefinition"/>
         <lang.syntaxHighlighterFactory
                 language="COBOL"
-                implementationClass="org.intellij.sdk.language.CobolSyntaxHighlighterFactory"/>
+                implementationClass="org.intellij.sdk.language.highlight.CobolSyntaxHighlighterFactory"/>
     </extensions>
 </idea-plugin>

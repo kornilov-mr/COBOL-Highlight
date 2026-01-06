@@ -12,48 +12,403 @@
   elementTypeClass='org.intellij.sdk.language.psi.CobolElementType'
   tokenTypeClass='org.intellij.sdk.language.psi.CobolTokenType'
   tokens=[
+  ALPHANUMERIC_EDITED_KEYWORD = 'ALPHANUMERIC-EDITED'
+  ALPHABETIC_LOWER_KEYWORD = 'ALPHABETIC-LOWER'
+  ALPHABETIC_UPPER_KEYWORD = 'ALPHABETIC-UPPER'
+  COMPUTATIONAL_1_KEYWORD = 'COMPUTATIONAL-1'
+  COMPUTATIONAL_2_KEYWORD = 'COMPUTATIONAL-2'
+  COMPUTATIONAL_3_KEYWORD = 'COMPUTATIONAL-3'
+  COMPUTATIONAL_4_KEYWORD = 'COMPUTATIONAL-4'
+  OBJECT_COMPUTER_KEYWORD = 'OBJECT-COMPUTER'
+  SOURCE_COMPUTER_KEYWORD = 'SOURCE-COMPUTER'
+  WORKING_STORAGE_KEYWORD = 'WORKING-STORAGE'
+  IDENTIFICATION_KEYWORD = 'IDENTIFICATION'
+  LINAGE_COUNTER_KEYWORD = 'LINAGE-COUNTER'
+  NUMERIC_EDITED_KEYWORD = 'NUMERIC-EDITED'
+  PACKED_DECIMAL_KEYWORD = 'PACKED-DECIMAL'
+  SORT_CORE_SIZE_KEYWORD = 'SORT-CORE-SIZE'
+  SORT_FILE_SIZE_KEYWORD = 'SORT-FILE-SIZE'
+  SORT_MODE_SIZE_KEYWORD = 'SORT-MODE-SIZE'
+  COMPUTATIONAL_KEYWORD = 'COMPUTATIONAL'
+  CONFIGURATION_KEYWORD = 'CONFIGURATION'
+  CORRESPONDING_KEYWORD = 'CORRESPONDING'
+  DATE_COMPILED_KEYWORD = 'DATE-COMPILED'
+  DECIMAL_POINT_KEYWORD = 'DECIMAL-POINT'
+  SEGMENT_LIMIT_KEYWORD = 'SEGMENT-LIMIT'
+  SPECIAL_NAMES_KEYWORD = 'SPECIAL-NAMES'
+  WHEN_COMPILED_KEYWORD = 'WHEN-COMPILED'
+  ALPHANUMERIC_KEYWORD = 'ALPHANUMERIC'
+  DATE_WRITTEN_KEYWORD = 'DATE-WRITTEN'
+  DECLARATIVES_KEYWORD = 'DECLARATIVES'
+  END_EVALUATE_KEYWORD = 'END-EVALUATE'
+  END_MULTIPLY_KEYWORD = 'END-MULTIPLY'
+  END_SUBTRACT_KEYWORD = 'END-SUBTRACT'
+  END_UNSTRING_KEYWORD = 'END-UNSTRING'
+  FILE_CONTROL_KEYWORD = 'FILE-CONTROL'
+  INPUT_OUTPUT_KEYWORD = 'INPUT-OUTPUT'
+  INSTALLATION_KEYWORD = 'INSTALLATION'
+  ORGANIZATION_KEYWORD = 'ORGANIZATION'
+  SORT_CONTROL_KEYWORD = 'SORT-CONTROL'
+  SORT_MESSAGE_KEYWORD = 'SORT-MESSAGE'
+  SYNCHRONIZED_KEYWORD = 'SYNCHRONIZED'
+  DAY_OF_WEEK_KEYWORD = 'DAY-OF-WEEK'
+  END_COMPUTE_KEYWORD = 'END-COMPUTE'
+  END_OF_PAGE_KEYWORD = 'END-OF-PAGE'
+  END_PERFORM_KEYWORD = 'END-PERFORM'
+  END_REWRITE_KEYWORD = 'END-REWRITE'
+  ENVIRONMENT_KEYWORD = 'ENVIRONMENT'
+  HIGH_VALUES_KEYWORD = 'HIGH-VALUES'
+  I_O_CONTROL_KEYWORD = 'I-O-CONTROL'
+  MORE_LABELS_KEYWORD = 'MORE-LABELS'
+  RETURN_CODE_KEYWORD = 'RETURN-CODE'
+  SORT_RETURN_KEYWORD = 'SORT-RETURN'
+  ALPHABETIC_KEYWORD = 'ALPHABETIC'
+  CHARACTERS_KEYWORD = 'CHARACTERS'
+  CONVERTING_KEYWORD = 'CONVERTING'
+  DEBUG_ITEM_KEYWORD = 'DEBUG-ITEM'
+  DESCENDING_KEYWORD = 'DESCENDING'
+  DUPLICATES_KEYWORD = 'DUPLICATES'
+  END_DELETE_KEYWORD = 'END-DELETE'
+  END_DIVIDE_KEYWORD = 'END-DIVIDE'
+  END_RETURN_KEYWORD = 'END-RETURN'
+  END_SEARCH_KEYWORD = 'END-SEARCH'
+  END_STRING_KEYWORD = 'END-STRING'
+  HIGH_VALUE_KEYWORD = 'HIGH-VALUE'
+  INITIALIZE_KEYWORD = 'INITIALIZE'
+  LOW_VALUES_KEYWORD = 'LOW-VALUES'
+  PROCEDURES_KEYWORD = 'PROCEDURES'
+  PROGRAM_ID_KEYWORD = 'PROGRAM-ID'
+  SEQUENTIAL_KEYWORD = 'SEQUENTIAL'
+  SORT_MERGE_KEYWORD = 'SORT-MERGE'
+  STANDARD_1_KEYWORD = 'STANDARD-1'
+  STANDARD_2_KEYWORD = 'STANDARD-2'
+  WRITE_ONLY_KEYWORD = 'WRITE-ONLY'
+  ADVANCING_KEYWORD = 'ADVANCING'
+  ALTERNATE_KEYWORD = 'ALTERNATE'
+  ASCENDING_KEYWORD = 'ASCENDING'
+  BEGINNING_KEYWORD = 'BEGINNING'
+  CHARACTER_KEYWORD = 'CHARACTER'
+  COLLATING_KEYWORD = 'COLLATING'
+  DEBUGGING_KEYWORD = 'DEBUGGING'
+  DEGUGGING_KEYWORD = 'DEGUGGING'
+  DELIMITED_KEYWORD = 'DELIMITED'
+  DELIMITER_KEYWORD = 'DELIMITER'
+  DEPENDING_KEYWORD = 'DEPENDING'
+  DISPLAY_1_KEYWORD = 'DISPLAY-1'
+  END_START_KEYWORD = 'END-START'
+  END_WRITE_KEYWORD = 'END-WRITE'
+  EXCEPTION_KEYWORD = 'EXCEPTION'
+  JUSTIFIED_KEYWORD = 'JUSTIFIED'
+  LOW_VALUE_KEYWORD = 'LOW-VALUE'
+  PROCEDURE_KEYWORD = 'PROCEDURE'
+  RECORDING_KEYWORD = 'RECORDING'
+  REDEFINES_KEYWORD = 'REDEFINES'
+  REFERENCE_KEYWORD = 'REFERENCE'
+  REMAINDER_KEYWORD = 'REMAINDER'
+  REPLACING_KEYWORD = 'REPLACING'
+  SHIFT_OUT_KEYWORD = 'SHIFT-OUT'
+  ASTERISK_CONTROL_KEYWORD = '*CONTROL'
+  ALPHABET_KEYWORD = 'ALPHABET'
+  CODE_SET_KEYWORD = 'CODE-SET'
+  CONTAINS_KEYWORD = 'CONTAINS'
+  CONTINUE_KEYWORD = 'CONTINUE'
+  CURRENCY_KEYWORD = 'CURRENCY'
+  DIVISION_KEYWORD = 'DIVISION'
+  END_CALL_KEYWORD = 'END-CALL'
+  END_READ_KEYWORD = 'END-READ'
+  EVALUATE_KEYWORD = 'EVALUATE'
+  EXTERNAL_KEYWORD = 'EXTERNAL'
+  MULTIPLE_KEYWORD = 'MULTIPLE'
+  MULTIPLY_KEYWORD = 'MULTIPLY'
+  NEGATIVE_KEYWORD = 'NEGATIVE'
+  NOSOURCE_KEYWORD = 'NOSOURCE'
+  OPTIONAL_KEYWORD = 'OPTIONAL'
+  OVERFLOW_KEYWORD = 'OVERFLOW'
+  PASSWORD_KEYWORD = 'PASSWORD'
+  POSITION_KEYWORD = 'POSITION'
+  POSITIVE_KEYWORD = 'POSITIVE'
+  RELATIVE_KEYWORD = 'RELATIVE'
+  REVERSED_KEYWORD = 'REVERSED'
+  SECURITY_KEYWORD = 'SECURITY'
+  SENTENCE_KEYWORD = 'SENTENCE'
+  SEPARATE_KEYWORD = 'SEPARATE'
+  SEQUENCE_KEYWORD = 'SEQUENCE'
+  SHIFT_IN_KEYWORD = 'SHIFT-IN'
+  STANDARD_KEYWORD = 'STANDARD'
+  SUBTRACT_KEYWORD = 'SUBTRACT'
+  SUPPRESS_KEYWORD = 'SUPPRESS'
+  SYMBOLIC_KEYWORD = 'SYMBOLIC'
+  TALLYING_KEYWORD = 'TALLYING'
+  TRAILING_KEYWORD = 'TRAILING'
+  UNSTRING_KEYWORD = 'UNSTRING'
+  ADDRESS_KEYWORD = 'ADDRESS'
+  COMPUTE_KEYWORD = 'COMPUTE'
+  CONTENT_KEYWORD = 'CONTENT'
+  DISPLAY_KEYWORD = 'DISPLAY'
+  DYNAMIC_KEYWORD = 'DYNAMIC'
+  END_ADD_KEYWORD = 'END-ADD'
+  FOOTING_KEYWORD = 'FOOTING'
+  GREATER_KEYWORD = 'GREATER'
+  INDEXED_KEYWORD = 'INDEXED'
+  INITIAL_KEYWORD = 'INITIAL'
+  INSPECT_KEYWORD = 'INSPECT'
+  INVALID_KEYWORD = 'INVALID'
+  LEADING_KEYWORD = 'LEADING'
+  LINKAGE_KEYWORD = 'LINKAGE'
+  MODULES_KEYWORD = 'MODULES'
+  NUMERIC_KEYWORD = 'NUMERIC'
+  OMITTED_KEYWORD = 'OMITTED'
+  PADDING_KEYWORD = 'PADDING'
+  PERFORM_KEYWORD = 'PERFORM'
+  PICTURE_KEYWORD = 'PICTURE'
+  POINTER_KEYWORD = 'POINTER'
+  PROCEED_KEYWORD = 'PROCEED'
+  PROCESS_KEYWORD = 'PROCESS'
+  PROGRAM_KEYWORD = 'PROGRAM'
+  RECORDS_KEYWORD = 'RECORDS'
+  RELEASE_KEYWORD = 'RELEASE'
+  REMOVAL_KEYWORD = 'REMOVAL'
+  RENAMES_KEYWORD = 'RENAMES'
+  REPLACE_KEYWORD = 'REPLACE'
+  RESERVE_KEYWORD = 'RESERVE'
+  REWRITE_KEYWORD = 'REWRITE'
+  ROUNDED_KEYWORD = 'ROUNDED'
+  SECTION_KEYWORD = 'SECTION'
+  SERVICE_KEYWORD = 'SERVICE'
+  THROUGH_KEYWORD = 'THROUGH'
+  VARYING_KEYWORD = 'VARYING'
+  ACCEPT_KEYWORD = 'ACCEPT'
+  ACCESS_KEYWORD = 'ACCESS'
+  ASSIGN_KEYWORD = 'ASSIGN'
+  AUTHOR_KEYWORD = 'AUTHOR'
+  BEFORE_KEYWORD = 'BEFORE'
+  BINARY_KEYWORD = 'BINARY'
+  BOTTOM_KEYWORD = 'BOTTOM'
+  CANCEL_KEYWORD = 'CANCEL'
+  COMMON_KEYWORD = 'COMMON'
+  COMP_1_KEYWORD = 'COMP-1'
+  COMP_2_KEYWORD = 'COMP-2'
+  COMP_3_KEYWORD = 'COMP-3'
+  COMP_4_KEYWORD = 'COMP-4'
+  DELETE_KEYWORD = 'DELETE'
+  DIVIDE_KEYWORD = 'DIVIDE'
+  EBCDIC_KEYWORD = 'EBCDIC'
+  END_IF_KEYWORD = 'END-IF'
+  ENDING_KEYWORD = 'ENDING'
+  EXTEND_KEYWORD = 'EXTEND'
+  FILLER_KEYWORD = 'FILLER'
+  GIVING_KEYWORD = 'GIVING'
+  GLOBAL_KEYWORD = 'GLOBAL'
+  GOBACK_KEYWORD = 'GOBACK'
+  INSERT_KEYWORD = 'INSERT'
+  LENGTH_KEYWORD = 'LENGTH'
+  LINAGE_KEYWORD = 'LINAGE'
+  MEMORY_KEYWORD = 'MEMORY'
+  NATIVE_KEYWORD = 'NATIVE'
+  NOLIST_KEYWORD = 'NOLIST'
+  OCCURS_KEYWORD = 'OCCURS'
+  OUTPUT_KEYWORD = 'OUTPUT'
+  QUOTES_KEYWORD = 'QUOTES'
+  RANDOM_KEYWORD = 'RANDOM'
+  RECORD_KEYWORD = 'RECORD'
+  RELOAD_KEYWORD = 'RELOAD'
+  RETURN_KEYWORD = 'RETURN'
+  REWIND_KEYWORD = 'REWIND'
+  SEARCH_KEYWORD = 'SEARCH'
+  SELECT_KEYWORD = 'SELECT'
+  SOURCE_KEYWORD = 'SOURCE'
+  SPACES_KEYWORD = 'SPACES'
+  STATUS_KEYWORD = 'STATUS'
+  STRING_KEYWORD = 'STRING'
+  VALUES_KEYWORD = 'VALUES'
+  ZEROES_KEYWORD = 'ZEROES'
+  AFTER_KEYWORD = 'AFTER'
+  ALTER_KEYWORD = 'ALTER'
+  APPLY_KEYWORD = 'APPLY'
+  AREAS_KEYWORD = 'AREAS'
+  BASIS_KEYWORD = 'BASIS'
+  BLANK_KEYWORD = 'BLANK'
+  BLOCK_KEYWORD = 'BLOCK'
+  CLASS_KEYWORD = 'CLASS'
+  CLOSE_KEYWORD = 'CLOSE'
+  COMMA_KEYWORD = 'COMMA'
+  COUNT_KEYWORD = 'COUNT'
+  EJECT_KEYWORD = 'EJECT'
+  ENTER_KEYWORD = 'ENTER'
+  ENTRY_KEYWORD = 'ENTRY'
+  EQUAL_KEYWORD = 'EQUAL'
+  ERROR_KEYWORD = 'ERROR'
+  EVERY_KEYWORD = 'EVERY'
+  FALSE_KEYWORD = 'FALSE'
+  FIRST_KEYWORD = 'FIRST'
+  INDEX_KEYWORD = 'INDEX'
+  INPUT_KEYWORD = 'INPUT'
+  KANJI_KEYWORD = 'KANJI'
+  LABEL_KEYWORD = 'LABEL'
+  LINES_KEYWORD = 'LINES'
+  MERGE_KEYWORD = 'MERGE'
+  NOMAP_KEYWORD = 'NOMAP'
+  NULLS_KEYWORD = 'NULLS'
+  ORDER_KEYWORD = 'ORDER'
+  OTHER_KEYWORD = 'OTHER'
+  QUOTE_KEYWORD = 'QUOTE'
+  READY_KEYWORD = 'READY'
+  RERUN_KEYWORD = 'RERUN'
+  RESET_KEYWORD = 'RESET'
+  RIGHT_KEYWORD = 'RIGHT'
+  SKIP1_KEYWORD = 'SKIP1'
+  SKIP2_KEYWORD = 'SKIP2'
+  SKIP3_KEYWORD = 'SKIP3'
+  SPACE_KEYWORD = 'SPACE'
+  START_KEYWORD = 'START'
+  TALLY_KEYWORD = 'TALLY'
+  TIMES_KEYWORD = 'TIMES'
+  TITLE_KEYWORD = 'TITLE'
+  TRACE_KEYWORD = 'TRACE'
+  UNTIL_KEYWORD = 'UNTIL'
+  USAGE_KEYWORD = 'USAGE'
+  USING_KEYWORD = 'USING'
+  VALUE_KEYWORD = 'VALUE'
+  WORDS_KEYWORD = 'WORDS'
+  WRITE_KEYWORD = 'WRITE'
+  ZEROS_KEYWORD = 'ZEROS'
+  ALSO_KEYWORD = 'ALSO'
+  AREA_KEYWORD = 'AREA'
+  CALL_KEYWORD = 'CALL'
+  COMP_KEYWORD = 'COMP'
+  COPY_KEYWORD = 'COPY'
+  CORR_KEYWORD = 'CORR'
+  DATA_KEYWORD = 'DATA'
+  DATE_KEYWORD = 'DATE'
+  DBCS_KEYWORD = 'DBCS'
+  DOWN_KEYWORD = 'DOWN'
+  EGCS_KEYWORD = 'EGCS'
+  ELSE_KEYWORD = 'ELSE'
+  EXIT_KEYWORD = 'EXIT'
+  FILE_KEYWORD = 'FILE'
+  FROM_KEYWORD = 'FROM'
+  INTO_KEYWORD = 'INTO'
+  JUST_KEYWORD = 'JUST'
+  LEFT_KEYWORD = 'LEFT'
+  LESS_KEYWORD = 'LESS'
+  LINE_KEYWORD = 'LINE'
+  LIST_KEYWORD = 'LIST'
+  LOCK_KEYWORD = 'LOCK'
+  MODE_KEYWORD = 'MODE'
+  MOVE_KEYWORD = 'MOVE'
+  NEXT_KEYWORD = 'NEXT'
+  NULL_KEYWORD = 'NULL'
+  OPEN_KEYWORD = 'OPEN'
+  PAGE_KEYWORD = 'PAGE'
+  READ_KEYWORD = 'READ'
+  REEL_KEYWORD = 'REEL'
+  SAME_KEYWORD = 'SAME'
+  SIGN_KEYWORD = 'SIGN'
+  SIZE_KEYWORD = 'SIZE'
+  SORT_KEYWORD = 'SORT'
+  STOP_KEYWORD = 'STOP'
+  SYNC_KEYWORD = 'SYNC'
+  TAPE_KEYWORD = 'TAPE'
+  TEST_KEYWORD = 'TEST'
+  THAN_KEYWORD = 'THAN'
+  THEN_KEYWORD = 'THEN'
+  THRU_KEYWORD = 'THRU'
+  TIME_KEYWORD = 'TIME'
+  TRUE_KEYWORD = 'TRUE'
+  UNIT_KEYWORD = 'UNIT'
+  UPON_KEYWORD = 'UPON'
+  WHEN_KEYWORD = 'WHEN'
+  WITH_KEYWORD = 'WITH'
+  ZERO_KEYWORD = 'ZERO'
+  ADD_KEYWORD = 'ADD'
+  ALL_KEYWORD = 'ALL'
+  AND_KEYWORD = 'AND'
+  ANY_KEYWORD = 'ANY'
+  ARE_KEYWORD = 'ARE'
+  CBL_KEYWORD = 'CBL'
+  DAY_KEYWORD = 'DAY'
+  END_KEYWORD = 'END'
+  EOP_KEYWORD = 'EOP'
+  FOR_KEYWORD = 'FOR'
+  I_O_KEYWORD = 'I-O'
+  KEY_KEYWORD = 'KEY'
+  MAP_KEYWORD = 'MAP'
+  NOT_KEYWORD = 'NOT'
+  OFF_KEYWORD = 'OFF'
+  PIC_KEYWORD = 'PIC'
+  RUN_KEYWORD = 'RUN'
+  SET_KEYWORD = 'SET'
+  TOP_KEYWORD = 'TOP'
+  USE_KEYWORD = 'USE'
+  DOUBLE_ASTERISK_KEYWORD = '**'
+  LEVEL_66_KEYWORD = '66'
+  LEVEL_88_KEYWORD = '88'
+  GREATER_THAN_OR_EQUAL_KEYWORD = '>='
+  AT_KEYWORD = 'AT'
+  BY_KEYWORD = 'BY'
+  FD_KEYWORD = 'FD'
+  GO_KEYWORD = 'GO'
+  ID_KEYWORD = 'ID'
+  IF_KEYWORD = 'IF'
+  IN_KEYWORD = 'IN'
+  IS_KEYWORD = 'IS'
+  NO_KEYWORD = 'NO'
+  OF_KEYWORD = 'OF'
+  ON_KEYWORD = 'ON'
+  OR_KEYWORD = 'OR'
+  SD_KEYWORD = 'SD'
+  TO_KEYWORD = 'TO'
+  UP_KEYWORD = 'UP'
+  LPAREN_KEYWORD = '('
+  RPAREN_KEYWORD = ')'
+  ASTERISK_KEYWORD = '*'
+  PLUS_KEYWORD = '+'
+  MINUS_KEYWORD = '-'
+  SLASH_KEYWORD = '/'
+  COLON_KEYWORD = ':'
+  LESS_THAN_KEYWORD = '<'
+  EQUALS_KEYWORD = '='
+  GREATER_THAN_KEYWORD = '>'
+  MODE_F_KEYWORD = 'F'
+  MODE_S_KEYWORD = 'S'
+  MODE_U_KEYWORD = 'U'
+  MODE_V_KEYWORD = 'V'
   ]
 }
 
-cobol-source-program	::=	( 'IDENTIFICATION' | 'ID' ) 'DIVISION' DOT program-id-cobol-source-program
+cobol-source-program	::=	( IDENTIFICATION_KEYWORD | ID_KEYWORD ) DIVISION_KEYWORD DOT program-id-cobol-source-program
 [ identification-division-content ]
-[ 'ENVIRONMENT' 'DIVISION' DOT environment-division-content ]
-[ 'DATA' 'DIVISION' DOT data-division-content ]
+[ ENVIRONMENT_KEYWORD DIVISION_KEYWORD DOT environment-division-content ]
+[ DATA_KEYWORD DIVISION_KEYWORD DOT data-division-content ]
 [ procedure-division ]
-[ { nested-cobol-source-program }* 'END' 'PROGRAM' program-name DOT ]
+[ { nested-cobol-source-program }* END_KEYWORD PROGRAM_KEYWORD program-name DOT ]
 
+program-id-cobol-source-program	::=	PROGRAM_ID_KEYWORD [ DOT ] program-name
+[ [ IS_KEYWORD ] INITIAL_KEYWORD [ PROGRAM_KEYWORD ] ] [ DOT ]
 
-
-
-program-id-cobol-source-program	::=	'PROGRAM-ID' [ DOT ] program-name
-[ [ 'IS' ] 'INITIAL' [ 'PROGRAM' ] ] [ DOT ]
-
-
-
-
-nested-cobol-source-program	::=	( 'IDENTIFICATION' | 'ID' ) 'DIVISION' DOT program-id-nested-cobol-source-program
+nested-cobol-source-program	::=	( IDENTIFICATION_KEYWORD | ID_KEYWORD ) DIVISION_KEYWORD DOT program-id-nested-cobol-source-program
 [ identification-division-content ]
-[ 'ENVIRONMENT' 'DIVISION' DOT environment-division-content ]
-[ 'DATA' 'DIVISION' DOT data-division-content ]
+[ ENVIRONMENT_KEYWORD DIVISION_KEYWORD DOT environment-division-content ]
+[ DATA_KEYWORD DIVISION_KEYWORD DOT data-division-content ]
 [ procedure-division ]
-{ nested-cobol-source-program }* 'END' 'PROGRAM' program-name DOT
+{ nested-cobol-source-program }* END_KEYWORD PROGRAM_KEYWORD program-name DOT
 
 
 
 
-program-id-nested-cobol-source-program	::=	'PROGRAM-ID' [ DOT ] program-name
-[ [ 'IS' ] ( 'COMMON' [ 'INITIAL' ] | 'INITIAL' [ 'COMMON' ] ) [ 'PROGRAM' ] ] [ DOT ]
+program-id-nested-cobol-source-program	::=	PROGRAM_ID_KEYWORD [ DOT ] program-name
+[ [ IS_KEYWORD ] ( COMMON_KEYWORD [ INITIAL_KEYWORD ] | INITIAL_KEYWORD [ COMMON_KEYWORD ] ) [ PROGRAM_KEYWORD ] ] [ DOT ]
 
 
 
 
-identification-division-content	::=	( [ 'AUTHOR' [ DOT ] { comment-entry }* ]
-| [ 'INSTALLATION' [ DOT ] { comment-entry }* ]
-| [ 'DATE-WRITTEN' [ DOT ] { comment-entry }* ]
-| [ 'DATE-COMPILED' [ DOT ] { comment-entry }* ]
-| [ 'SECURITY' [ DOT ] { comment-entry }* ] )
+identification-division-content	::=	identification-division-content_added*
 
-
+identification-division-content_added ::= AUTHOR_KEYWORD [ DOT ] { COMMENT_ENTRY }*
+                                        |  INSTALLATION_KEYWORD [ DOT ] { COMMENT_ENTRY }*
+                                        |  DATE_WRITTEN_KEYWORD [ DOT ] { COMMENT_ENTRY }*
+                                        |  DATE_COMPILED_KEYWORD [ DOT ] { COMMENT_ENTRY }*
+                                        |  SECURITY_KEYWORD [ DOT ] { COMMENT_ENTRY }*
 
 
 environment-division-content	::=	[ configuration-section ] [ input-output-section ]
@@ -61,7 +416,7 @@ environment-division-content	::=	[ configuration-section ] [ input-output-sectio
 
 
 
-configuration-section	::=	'CONFIGURATION' 'SECTION' DOT configuration-section-paragraphs
+configuration-section	::=	CONFIGURATION_KEYWORD SECTION_KEYWORD DOT configuration-section-paragraphs
 
 
 
@@ -72,185 +427,185 @@ configuration-section-paragraphs	::=	[ source-computer-paragraph ] [ object-comp
 
 
 
-source-computer-paragraph	::=	'SOURCE-COMPUTER' DOT
-[ computer-name [ [ 'WITH' ] 'DEBUGGING' 'MODE' ] DOT ]
+source-computer-paragraph	::=	SOURCE_COMPUTER_KEYWORD DOT
+[ computer-name [ [ WITH_KEYWORD ] DEBUGGING_KEYWORD MODE_KEYWORD ] DOT ]
 
 
 
 
-object-computer-paragraph	::=	'OBJECT-COMPUTER' DOT
-[ computer-name [ 'MEMORY' [ 'SIZE' ] integer ( 'WORDS' | 'CHARACTERS' | 'MODULES' ) ] object-computer-paragraph-sequence-phrase DOT ]
+object-computer-paragraph	::=	OBJECT_COMPUTER_KEYWORD DOT
+[ computer-name [ MEMORY_KEYWORD [ SIZE_KEYWORD ] integer ( WORDS_KEYWORD | CHARACTERS_KEYWORD | MODULES_KEYWORD ) ] object-computer-paragraph-sequence-phrase DOT ]
 
 
 
 
-object-computer-paragraph-sequence-phrase	::=	[ [ 'PROGRAM' ] [ 'COLLATING' ] 'SEQUENCE' [ 'IS' ] alphabet-name ]
-[ 'SEGMENT-LIMIT' [ 'IS' ] PRIORITY_NUMBER ]
+object-computer-paragraph-sequence-phrase	::=	[ [ PROGRAM_KEYWORD ] [ COLLATING_KEYWORD ] SEQUENCE_KEYWORD [ IS_KEYWORD ] alphabet-name ]
+[ SEGMENT_LIMIT_KEYWORD [ IS_KEYWORD ] PRIORITY_NUMBER ]
 
 
 
 
-special-names-paragraph	::=	'SPECIAL-NAMES' DOT { ( environment-name [ 'IS' ] mnemonic-name | environment-name ( [ 'IS' ] mnemonic-name [ special-names-paragraph-status-phrase ] | special-names-paragraph-status-phrase ) ) }*
+special-names-paragraph	::=	SPECIAL_NAMES_KEYWORD DOT { ( environment-name [ IS_KEYWORD ] mnemonic-name | environment-name ( [ IS_KEYWORD ] mnemonic-name [ special-names-paragraph-status-phrase ] | special-names-paragraph-status-phrase ) ) }*
 special-names-paragraph-clauses [ DOT ]
 
 
 
 
-special-names-paragraph-clauses	::=	( { alphabet-clause }*
-| { symbolic-characters-clause }*
-| { class-clause }*
-| [ currency-sign-clause ]
-| [ decimal-point-clause ] )
+special-names-paragraph-clauses	::=	 special-names-paragraph-clauses_added*
+
+special-names-paragraph-clauses_added ::= { alphabet-clause }+
+                                        | { symbolic-characters-clause }+
+                                        | { class-clause }+
+                                        |  currency-sign-clause
+                                        | decimal-point-clause
+
+
+alphabet-clause	::=	ALPHABET_KEYWORD alphabet-name [ IS_KEYWORD ] ( STANDARD_1_KEYWORD | STANDARD_2_KEYWORD | NATIVE_KEYWORD | EBCDIC_KEYWORD | { literal [ ( ( THROUGH_KEYWORD | THRU_KEYWORD ) literal | { ALSO_KEYWORD literal }+ ) ] }+ )
 
 
 
 
-alphabet-clause	::=	'ALPHABET' alphabet-name [ 'IS' ] ( 'STANDARD-1' | 'STANDARD-2' | 'NATIVE' | 'EBCDIC' | { literal [ ( ( 'THROUGH' | 'THRU' ) literal | { 'ALSO' literal }+ ) ] }+ )
+symbolic-characters-clause	::=	SYMBOLIC_KEYWORD [ CHARACTERS_KEYWORD ] { { symbolic-character }+ [ ( ARE_KEYWORD | IS_KEYWORD ) ] { integer }+ }+ [ IN_KEYWORD alphabet-name ]
 
 
 
 
-symbolic-characters-clause	::=	'SYMBOLIC' [ 'CHARACTERS' ] { { symbolic-character }+ [ ( 'ARE' | 'IS' ) ] { integer }+ }+ [ 'IN' alphabet-name ]
+class-clause	::=	CLASS_KEYWORD class-name [ IS_KEYWORD ] { literal [ ( THROUGH_KEYWORD | THRU_KEYWORD ) literal ] }+
 
 
 
 
-class-clause	::=	'CLASS' class-name [ 'IS' ] { literal [ ( 'THROUGH' | 'THRU' ) literal ] }+
+currency-sign-clause	::=	CURRENCY_KEYWORD [ SIGN_KEYWORD ] [ IS_KEYWORD ] literal
 
 
 
 
-currency-sign-clause	::=	'CURRENCY' [ 'SIGN' ] [ 'IS' ] literal
+decimal-point-clause	::=	DECIMAL_POINT_KEYWORD [ IS_KEYWORD ] COMMA_KEYWORD
 
 
 
 
-decimal-point-clause	::=	'DECIMAL-POINT' [ 'IS' ] 'COMMA'
+special-names-paragraph-status-phrase	::=	( ON_KEYWORD [ STATUS_KEYWORD ] [ IS_KEYWORD ] condition [ OFF_KEYWORD [ STATUS_KEYWORD ] [ IS_KEYWORD ] condition ] | OFF_KEYWORD [ STATUS_KEYWORD ] [ IS_KEYWORD ] condition [ ON_KEYWORD [ STATUS_KEYWORD ] [ IS_KEYWORD ] condition ] )
 
 
 
 
-special-names-paragraph-status-phrase	::=	( 'ON' [ 'STATUS' ] [ 'IS' ] condition [ 'OFF' [ 'STATUS' ] [ 'IS' ] condition ] | 'OFF' [ 'STATUS' ] [ 'IS' ] condition [ 'ON' [ 'STATUS' ] [ 'IS' ] condition ] )
-
-
-
-
-input-output-section	::=	'INPUT-OUTPUT' 'SECTION' DOT [ file-control-paragraph ]
+input-output-section	::=	INPUT_OUTPUT_KEYWORD SECTION_KEYWORD DOT [ file-control-paragraph ]
 [ i-o-control-paragraph ]
 
 
 
 
-file-control-paragraph	::=	'FILE-CONTROL' DOT
+file-control-paragraph	::=	FILE_CONTROL_KEYWORD DOT
 { file-control-entry }*
 
 
 
+file-control-entry_added1 ::= reserve-clause
+                             | [ ORGANIZATION_KEYWORD [ IS_KEYWORD ] ] SEQUENTIAL_KEYWORD
+                             |  padding-character-clause
+                             |  record-delimiter-clause
+                             |  ACCESS_KEYWORD [ MODE_KEYWORD ] [ IS_KEYWORD ] SEQUENTIAL_KEYWORD
+                             |  password-clause
+                             |  file-status-clause
 
-file-control-entry	::=	select-clause assign-clause
-( [ reserve-clause ]
-| [ [ 'ORGANIZATION' [ 'IS' ] ] 'SEQUENTIAL' ]
-| [ padding-character-clause ]
-| [ record-delimiter-clause ]
-| [ 'ACCESS' [ 'MODE' ] [ 'IS' ] 'SEQUENTIAL' ]
-| [ password-clause ]
-| [ file-status-clause ] ) DOT
+file-control-entry_added2 ::=  reserve-clause
+                              |  ORGANIZATION_KEYWORD [ IS_KEYWORD ]  RELATIVE_KEYWORD
+                              |  ACCESS_KEYWORD [ MODE_KEYWORD ] [ IS_KEYWORD ] ( SEQUENTIAL_KEYWORD [ relative-key-clause ] | ( RANDOM_KEYWORD | DYNAMIC_KEYWORD ) relative-key-clause )
+                              | password-clause
+                              |  file-status-clause
 
-file-control-entry	::=	select-clause assign-clause
-( [ reserve-clause ]
-| [ 'ORGANIZATION' [ 'IS' ] ] 'RELATIVE'
-| [ 'ACCESS' [ 'MODE' ] [ 'IS' ] ( 'SEQUENTIAL' [ relative-key-clause ] | ( 'RANDOM' | 'DYNAMIC' ) relative-key-clause ) ]
-| [ password-clause ]
-| [ file-status-clause ] ) DOT
-
-file-control-entry	::=	select-clause assign-clause
-( [ reserve-clause ]
-| [ 'ORGANIZATION' [ 'IS' ] ] 'INDEXED'
-| [ 'ACCESS' [ 'MODE' ] [ 'IS' ] ( 'SEQUENTIAL' | 'RANDOM' | 'DYNAMIC' ) ]
-| record-key-clause
-| [ password-clause ]
-| { alternate-record-key-clause }*
-| [ file-status-clause ] ) DOT
+file-control-entry_added3 ::=  reserve-clause
+                              | [ ORGANIZATION_KEYWORD [ IS_KEYWORD ] ] INDEXED_KEYWORD
+                              |  ACCESS_KEYWORD [ MODE_KEYWORD ] [ IS_KEYWORD ] ( SEQUENTIAL_KEYWORD | RANDOM_KEYWORD | DYNAMIC_KEYWORD )
+                              | record-key-clause
+                              |  password-clause
+                              | { alternate-record-key-clause }+
+                              |  file-status-clause
 
 
-
-
-select-clause	::=	'SELECT' [ 'OPTIONAL' ] file-name
+file-control-entry	::=(	select-clause assign-clause
+    (file-control-entry_added1) DOT)|(select-clause assign-clause ( file-control-entry_added2 ) DOT)| (select-clause assign-clause(file-control-entry_added3) DOT)
 
 
 
 
-assign-clause	::=	'ASSIGN' [ 'TO' ] { ( assignment-name | literal ) }+
+select-clause	::=	SELECT_KEYWORD [ OPTIONAL_KEYWORD ] file-name
 
 
 
 
-reserve-clause	::=	'RESERVE' integer [ ( 'AREA' | 'AREAS' ) ]
+assign-clause	::=	ASSIGN_KEYWORD [ TO_KEYWORD ] { ( assignment-name | literal ) }+
 
 
 
 
-padding-character-clause	::=	'PADDING' [ 'CHARACTER' ] [ 'IS' ] ( qualified-data-name | literal )
+reserve-clause	::=	RESERVE_KEYWORD integer [ ( AREA_KEYWORD | AREAS_KEYWORD ) ]
 
 
 
 
-record-delimiter-clause	::=	'RECORD' 'DELIMITER' [ 'IS' ] ( 'STANDARD-1' | assignment-name )
+padding-character-clause	::=	PADDING_KEYWORD [ CHARACTER_KEYWORD ] [ IS_KEYWORD ] ( qualified-data-name | literal )
 
 
 
 
-record-key-clause	::=	'RECORD' [ 'KEY' ] [ 'IS' ] qualified-data-name
+record-delimiter-clause	::=	RECORD_KEYWORD DELIMITER_KEYWORD [ IS_KEYWORD ] ( STANDARD_1_KEYWORD | assignment-name )
 
 
 
 
-alternate-record-key-clause	::=	'ALTERNATE' [ 'RECORD' ] [ 'KEY' ] [ 'IS' ] qualified-data-name
-[ password-clause ] [ [ 'WITH' ] 'DUPLICATES' ]
+record-key-clause	::=	RECORD_KEYWORD [ KEY_KEYWORD ] [ IS_KEYWORD ] qualified-data-name
 
 
 
 
-relative-key-clause	::=	'RELATIVE' [ 'KEY' ] [ 'IS' ] qualified-data-name
+alternate-record-key-clause	::=	ALTERNATE_KEYWORD [ RECORD_KEYWORD ] [ KEY_KEYWORD ] [ IS_KEYWORD ] qualified-data-name
+[ password-clause ] [ [ WITH_KEYWORD ] DUPLICATES_KEYWORD ]
 
 
 
 
-password-clause	::=	'PASSWORD' [ 'IS' ] data-name
+relative-key-clause	::=	RELATIVE_KEYWORD [ KEY_KEYWORD ] [ IS_KEYWORD ] qualified-data-name
 
 
 
 
-file-status-clause	::=	[ 'FILE' ] 'STATUS' [ 'IS' ] qualified-data-name [ qualified-data-name ]
+password-clause	::=	PASSWORD_KEYWORD [ IS_KEYWORD ] data-name
 
 
 
 
-i-o-control-paragraph	::=	'I-O-CONTROL' DOT [ { ( qsam-or-sam-i-o-control-entries | vsam-i-o-control-entries ) }+ DOT ]
+file-status-clause	::=	[ FILE_KEYWORD ] STATUS_KEYWORD [ IS_KEYWORD ] qualified-data-name [ qualified-data-name ]
+
+
+
+
+i-o-control-paragraph	::=	I_O_CONTROL_KEYWORD DOT [ { ( qsam-or-sam-i-o-control-entries | vsam-i-o-control-entries ) }+ DOT ]
 [ sort-merge-i-o-control-entries DOT ]
 
 
 
 
-qsam-or-sam-i-o-control-entries	::=	( 'RERUN' 'ON' ( assignment-name | file-name ) [ 'EVERY' ] ( integer 'RECORDS' | 'END' [ 'OF' ] ( 'REEL' | 'UNIT' ) ) [ 'OF' ] file-name | 'SAME' [ 'RECORD' ] [ 'AREA' ] [ 'FOR' ] file-name { file-name }+ | 'MULTIPLE' 'FILE' [ 'TAPE' ] [ 'CONTAINS' ] { file-name [ 'POSITION' integer ] }+ | 'APPLY' 'WRITE-ONLY' [ 'ON' ] { file-name }+ )
+qsam-or-sam-i-o-control-entries	::=	( RERUN_KEYWORD ON_KEYWORD ( assignment-name | file-name ) [ EVERY_KEYWORD ] ( integer RECORDS_KEYWORD | END_KEYWORD [ OF_KEYWORD ] ( REEL_KEYWORD | UNIT_KEYWORD ) ) [ OF_KEYWORD ] file-name | SAME_KEYWORD [ RECORD_KEYWORD ] [ AREA_KEYWORD ] [ FOR_KEYWORD ] file-name { file-name }+ | MULTIPLE_KEYWORD FILE_KEYWORD [ TAPE_KEYWORD ] [ CONTAINS_KEYWORD ] { file-name [ POSITION_KEYWORD integer ] }+ | APPLY_KEYWORD WRITE_ONLY_KEYWORD [ ON_KEYWORD ] { file-name }+ )
 
 
 
 
-vsam-i-o-control-entries	::=	( 'RERUN' 'ON' ( assignment-name | file-name ) [ 'EVERY' ] integer 'RECORDS' [ 'OF' ] file-name | 'SAME' [ 'RECORD' ] [ 'AREA' ] [ 'FOR' ] file-name { file-name }+ )
+vsam-i-o-control-entries	::=	( RERUN_KEYWORD ON_KEYWORD ( assignment-name | file-name ) [ EVERY_KEYWORD ] integer RECORDS_KEYWORD [ OF_KEYWORD ] file-name | SAME_KEYWORD [ RECORD_KEYWORD ] [ AREA_KEYWORD ] [ FOR_KEYWORD ] file-name { file-name }+ )
 
 
 
 
-sort-merge-i-o-control-entries	::=	[ 'RERUN' 'ON' assignment-name ]
-{ 'SAME' ( 'RECORD' | 'SORT' | 'SORT-MERGE' ) [ 'AREA' ] [ 'FOR' ] file-name { file-name }+ }+
+sort-merge-i-o-control-entries	::=	[ RERUN_KEYWORD ON_KEYWORD assignment-name ]
+{ SAME_KEYWORD ( RECORD_KEYWORD | SORT_KEYWORD | SORT_MERGE_KEYWORD ) [ AREA_KEYWORD ] [ FOR_KEYWORD ] file-name { file-name }+ }+
 
 
 
 
-data-division-content	::=	[ 'FILE' 'SECTION' DOT { file-and-sort-description-entry { record-description-entry }+ }* ]
-[ 'WORKING-STORAGE' 'SECTION' DOT { ( record-description-entry | data-item-description-entry ) }* ]
-[ 'LINKAGE' 'SECTION' DOT { ( record-description-entry | data-item-description-entry ) }* ]
+data-division-content	::=	[ FILE_KEYWORD SECTION_KEYWORD DOT { file-and-sort-description-entry { record-description-entry }+ }* ]
+[ WORKING_STORAGE_KEYWORD SECTION_KEYWORD DOT { ( record-description-entry | data-item-description-entry ) }* ]
+[ LINKAGE_KEYWORD SECTION_KEYWORD DOT { ( record-description-entry | data-item-description-entry ) }* ]
 
 
 
@@ -265,182 +620,179 @@ record-description-entry	::=	data-description-entry
 
 
 
-file-and-sort-description-entry	::=	( 'FD' | 'SD' ) file-name file-and-sort-description-entry-clauses DOT
+file-and-sort-description-entry	::=	( FD_KEYWORD | SD_KEYWORD ) file-name file-and-sort-description-entry-clauses DOT
 
 
 
 
-file-and-sort-description-entry-clauses	::=	( [ external-clause ]
-| [ global-clause ]
-| [ block-contains-clause ]
-| [ record-clause ]
-| [ label-records-clause ]
-| [ value-of-clause ]
-| [ data-records-clause ]
-| [ linage-clause ]
-| [ recording-mode-clause ]
-| [ code-set-clause ] )
+file-and-sort-description-entry-clauses	::=	{  external-clause
+|  global-clause
+|  block-contains-clause
+|  record-clause
+|  label-records-clause
+|  value-of-clause
+|  data-records-clause
+|  linage-clause
+|  recording-mode-clause
+|  code-set-clause  }*
 
 
 
 
-external-clause	::=	[ 'IS' ] 'EXTERNAL'
+external-clause	::=	[ IS_KEYWORD ] EXTERNAL_KEYWORD
 
 
 
 
-global-clause	::=	[ 'IS' ] 'GLOBAL'
+global-clause	::=	[ IS_KEYWORD ] GLOBAL_KEYWORD
 
 
 
 
-block-contains-clause	::=	'BLOCK' [ 'CONTAINS' ] [ ( integer | zero ) 'TO' ] ( integer | zero ) [ ( 'CHARACTERS' | 'RECORDS' ) ]
+block-contains-clause	::=	BLOCK_KEYWORD [ CONTAINS_KEYWORD ] [ ( integer | zero ) TO_KEYWORD ] ( integer | zero ) [ ( CHARACTERS_KEYWORD | RECORDS_KEYWORD ) ]
 
 
 
 
-record-clause	::=	'RECORD'
-( [ 'CONTAINS' ] ( integer | zero ) [ 'CHARACTERS' ]
-| [ 'CONTAINS' ] ( integer | zero ) 'TO' ( integer | zero ) [ 'CHARACTERS' ]
-| record-varying-phrase [ 'DEPENDING' [ 'ON' ] data-name ]
+record-clause	::=	RECORD_KEYWORD
+( [ CONTAINS_KEYWORD ] ( integer | zero ) [ CHARACTERS_KEYWORD ]
+| [ CONTAINS_KEYWORD ] ( integer | zero ) TO_KEYWORD ( integer | zero ) [ CHARACTERS_KEYWORD ]
+| record-varying-phrase [ DEPENDING_KEYWORD [ ON_KEYWORD ] data-name ]
 )
 
 
 
 
-record-varying-phrase	::=	[ 'IS' ] 'VARYING' [ 'IN' ] [ 'SIZE' ] [ [ 'FROM' ] integer ] [ 'TO' integer ] [ 'CHARACTERS' ]
+record-varying-phrase	::=	[ IS_KEYWORD ] VARYING_KEYWORD [ IN_KEYWORD ] [ SIZE_KEYWORD ] [ [ FROM_KEYWORD ] integer ] [ TO_KEYWORD integer ] [ CHARACTERS_KEYWORD ]
 
 
 
 
-label-records-clause	::=	'LABEL' ( 'RECORD' [ 'IS' ] | 'RECORDS' [ 'ARE' ] ) ( 'STANDARD' | 'OMITTED' | { data-name }+ )
+label-records-clause	::=	LABEL_KEYWORD ( RECORD_KEYWORD [ IS_KEYWORD ] | RECORDS_KEYWORD [ ARE_KEYWORD ] ) ( STANDARD_KEYWORD | OMITTED_KEYWORD | { data-name }+ )
 
 
 
 
-value-of-clause	::=	'VALUE' 'OF' { SYSTEM_NAME [ 'IS' ] ( qualified-data-name | literal ) }+
+value-of-clause	::=	VALUE_KEYWORD OF_KEYWORD { SYSTEM_NAME [ IS_KEYWORD ] ( qualified-data-name | literal ) }+
 
 
 
 
-data-records-clause	::=	'DATA' ( 'RECORD' [ 'IS' ] | 'RECORDS' [ 'ARE' ] ) { data-name }+
+data-records-clause	::=	DATA_KEYWORD ( RECORD_KEYWORD [ IS_KEYWORD ] | RECORDS_KEYWORD [ ARE_KEYWORD ] ) { data-name }+
 
 
 
 
-linage-clause	::=	'LINAGE' [ 'IS' ] ( data-name | integer ) [ 'LINES' ] linage-footing-phrase
+linage-clause	::=	LINAGE_KEYWORD [ IS_KEYWORD ] ( data-name | integer ) [ LINES_KEYWORD ] linage-footing-phrase
 
 
 
 
-linage-footing-phrase	::=	[ [ 'WITH' ] 'FOOTING' [ 'AT' ] ( data-name | integer ) ] [ [ 'LINES' ] [ 'AT' ] 'TOP' ( data-name | integer ) ]
-[ [ 'LINES' ] [ 'AT' ] 'BOTTOM' ( data-name | integer ) ]
+linage-footing-phrase	::=	[ [ WITH_KEYWORD ] FOOTING_KEYWORD [ AT_KEYWORD ] ( data-name | integer ) ] [ [ LINES_KEYWORD ] [ AT_KEYWORD ] TOP_KEYWORD ( data-name | integer ) ]
+[ [ LINES_KEYWORD ] [ AT_KEYWORD ] BOTTOM_KEYWORD ( data-name | integer ) ]
 
 
 
 
-recording-mode-clause	::=	'RECORDING' [ 'MODE' ] [ 'IS' ] mode
+recording-mode-clause	::=	RECORDING_KEYWORD [ MODE_KEYWORD ] [ IS_KEYWORD ] mode
 
 
 
 
-code-set-clause	::=	'CODE-SET' [ 'IS' ] alphabet-name
+code-set-clause	::=	CODE_SET_KEYWORD [ IS_KEYWORD ] alphabet-name
 
 
 
 
-data-description-entry	::=	LEVEL_NUMBER [ ( data-name | 'FILLER' ) ] data-description-entry-clauses DOT
+data-description-entry	::=	LEVEL_NUMBER [ ( data-name | FILLER_KEYWORD ) ] data-description-entry-clauses DOT
 
-data-description-entry	::=	'66' data-name renames-clause DOT
 
-data-description-entry	::=	'88' condition-name condition-value-clause DOT
 
 
 
+data-description-entry-clauses	::=data-description-entry-clauses_added*
+data-description-entry-clauses_added ::=  redefines-clause
+                                         |  blank-when-zero-clause
+                                         |  external-clause
+                                         |  global-clause
+                                         |  justified-clause
+                                         |  occurs-clause
+                                         |  picture-clause
+                                         |  sign-clause
+                                         |  synchronized-clause
+                                         |  usage-clause
+                                         |  data-value-clause
 
-data-description-entry-clauses	::=	( [ redefines-clause ]
-| [ blank-when-zero-clause ]
-| [ external-clause ]
-| [ global-clause ]
-| [ justified-clause ]
-| [ occurs-clause ]
-| [ picture-clause ]
-| [ sign-clause ]
-| [ synchronized-clause ]
-| [ usage-clause ]
-| [ data-value-clause ] )
 
 
 
+redefines-clause	::=	REDEFINES_KEYWORD data-name
 
-redefines-clause	::=	'REDEFINES' data-name
 
 
 
+blank-when-zero-clause	::=	BLANK_KEYWORD [ WHEN_KEYWORD ] ( ZERO_KEYWORD | ZEROS_KEYWORD | ZEROES_KEYWORD )
 
-blank-when-zero-clause	::=	'BLANK' [ 'WHEN' ] ( 'ZERO' | 'ZEROS' | 'ZEROES' )
 
 
 
+justified-clause	::=	( JUSTIFIED_KEYWORD | JUST_KEYWORD ) [ RIGHT_KEYWORD ]
 
-justified-clause	::=	( 'JUSTIFIED' | 'JUST' ) [ 'RIGHT' ]
 
 
+occurs-clause ::= occurs-clause_1|occurs-clause_2
+occurs-clause_1	::=	OCCURS_KEYWORD integer [ TIMES_KEYWORD ]
+{ ( ASCENDING_KEYWORD | DESCENDING_KEYWORD ) [ KEY_KEYWORD ] [ IS_KEYWORD ] { qualified-data-name }+ }*
+[ INDEXED_KEYWORD [ BY_KEYWORD ] { index-name }+ ]
 
+occurs-clause_2	::=	OCCURS_KEYWORD [ ( integer | zero ) TO_KEYWORD ] integer [ TIMES_KEYWORD ] DEPENDING_KEYWORD
+[ ON_KEYWORD ] qualified-data-name
+{ ( ASCENDING_KEYWORD | DESCENDING_KEYWORD ) [ KEY_KEYWORD ] [ IS_KEYWORD ] { qualified-data-name }+ }*
+[ INDEXED_KEYWORD [ BY_KEYWORD ] { index-name }+ ]
 
-occurs-clause	::=	'OCCURS' integer [ 'TIMES' ]
-{ ( 'ASCENDING' | 'DESCENDING' ) [ 'KEY' ] [ 'IS' ] { qualified-data-name }+ }*
-[ 'INDEXED' [ 'BY' ] { index-name }+ ]
 
-occurs-clause	::=	'OCCURS' [ ( integer | zero ) 'TO' ] integer [ 'TIMES' ] 'DEPENDING'
-[ 'ON' ] qualified-data-name
-{ ( 'ASCENDING' | 'DESCENDING' ) [ 'KEY' ] [ 'IS' ] { qualified-data-name }+ }*
-[ 'INDEXED' [ 'BY' ] { index-name }+ ]
 
 
+picture-clause	::=	( PICTURE_KEYWORD | PIC_KEYWORD ) [ IS_KEYWORD ] PICTURE-STRING
 
 
-picture-clause	::=	( 'PICTURE' | 'PIC' ) [ 'IS' ] PICTURE-STRING
 
 
+sign-clause	::=	[ SIGN_KEYWORD [ IS_KEYWORD ] ] ( LEADING_KEYWORD | TRAILING_KEYWORD ) [ SEPARATE_KEYWORD [ CHARACTER_KEYWORD ] ]
 
 
-sign-clause	::=	[ 'SIGN' [ 'IS' ] ] ( 'LEADING' | 'TRAILING' ) [ 'SEPARATE' [ 'CHARACTER' ] ]
 
 
+synchronized-clause	::=	( SYNCHRONIZED_KEYWORD | SYNC_KEYWORD ) [ ( LEFT_KEYWORD | RIGHT_KEYWORD ) ]
 
 
-synchronized-clause	::=	( 'SYNCHRONIZED' | 'SYNC' ) [ ( 'LEFT' | 'RIGHT' ) ]
 
 
+usage-clause	::=	[ USAGE_KEYWORD [ IS_KEYWORD ] ] ( BINARY_KEYWORD | COMP_KEYWORD | COMP_1_KEYWORD | COMP_2_KEYWORD | COMP_3_KEYWORD | COMP_4_KEYWORD | COMPUTATIONAL_KEYWORD | COMPUTATIONAL_1_KEYWORD | COMPUTATIONAL_2_KEYWORD | COMPUTATIONAL_3_KEYWORD | COMPUTATIONAL_4_KEYWORD | DISPLAY_KEYWORD | DISPLAY_1_KEYWORD | INDEX_KEYWORD | PACKED_DECIMAL_KEYWORD | POINTER_KEYWORD )
 
 
-usage-clause	::=	[ 'USAGE' [ 'IS' ] ] ( 'BINARY' | 'COMP' | 'COMP-1' | 'COMP-2' | 'COMP-3' | 'COMP-4' | 'COMPUTATIONAL' | 'COMPUTATIONAL-1' | 'COMPUTATIONAL-2' | 'COMPUTATIONAL-3' | 'COMPUTATIONAL-4' | 'DISPLAY' | 'DISPLAY-1' | 'INDEX' | 'PACKED-DECIMAL' | 'POINTER' )
 
 
+condition-value-clause	::=	( VALUE_KEYWORD [ IS_KEYWORD ] | VALUES_KEYWORD [ ARE_KEYWORD ] ) { literal [ ( THROUGH_KEYWORD | THRU_KEYWORD ) literal ] }+
 
 
-condition-value-clause	::=	( 'VALUE' [ 'IS' ] | 'VALUES' [ 'ARE' ] ) { literal [ ( 'THROUGH' | 'THRU' ) literal ] }+
 
 
+data-value-clause	::=	VALUE_KEYWORD [ IS_KEYWORD ] literal
 
 
-data-value-clause	::=	'VALUE' [ 'IS' ] literal
 
 
+renames-clause	::=	RENAMES_KEYWORD qualified-data-name [ ( THROUGH_KEYWORD | THRU_KEYWORD ) qualified-data-name ]
 
 
-renames-clause	::=	'RENAMES' qualified-data-name [ ( 'THROUGH' | 'THRU' ) qualified-data-name ]
 
 
-
-
-procedure-division	::=	'PROCEDURE' 'DIVISION' [ 'USING' { data-name }+ ] DOT
-[ 'DECLARATIVES' DOT { section-header DOT use-statement DOT paragraphs }+ 'END' 'DECLARATIVES' DOT ]
-sections
-
-procedure-division	::=	'PROCEDURE' 'DIVISION' [ 'USING' { data-name }+ ] DOT
-paragraphs
+procedure-division	::=(	PROCEDURE_KEYWORD DIVISION_KEYWORD [ USING_KEYWORD { data-name }+ ] DOT
+[ DECLARATIVES_KEYWORD DOT { section-header DOT use-statement DOT paragraphs }+ END_KEYWORD DECLARATIVES_KEYWORD DOT ]
+sections)
+|(PROCEDURE_KEYWORD DIVISION_KEYWORD [ USING_KEYWORD { data-name }+ ] DOT
+paragraphs)
 
 
 
@@ -450,7 +802,7 @@ sections	::=	paragraphs { section-header DOT paragraphs }*
 
 
 
-section-header	::=	section-name 'SECTION' [ PRIORITY_NUMBER ]
+section-header	::=	section-name SECTION_KEYWORD [ PRIORITY_NUMBER ]
 
 
 
@@ -460,9 +812,7 @@ paragraphs	::=	{ sentence }* { paragraph }*
 
 
 
-paragraph	::=	paragraph-name DOT { sentence }*
-
-paragraph	::=	altered-goto
+paragraph	::=	(paragraph-name DOT { sentence }*)|	altered-goto
 
 
 
@@ -518,406 +868,407 @@ statement	::=	( accept-statement
 
 
 
+accept-statement ::= accept-statement_1|accept-statement_2
 
-accept-statement	::=	'ACCEPT' identifier [ 'FROM' ( mnemonic-name | environment-name ) ]
+accept-statement_1	::=	ACCEPT_KEYWORD identifier [ FROM_KEYWORD ( mnemonic-name | environment-name ) ]
 
-accept-statement	::=	'ACCEPT' identifier 'FROM' ( 'DATE' | 'DAY' | 'DAY-OF-WEEK' | 'TIME' )
-
-
-
-
-add-statement	::=	'ADD' { ( identifier | literal ) }+ 'TO' { identifier [ 'ROUNDED' ] }+
-[ [ 'ON' ] 'SIZE' 'ERROR' statement-list ]
-[ 'NOT' [ 'ON' ] 'SIZE' 'ERROR' statement-list ]
-[ 'END-ADD' ]
-
-add-statement	::=	'ADD' { ( identifier | literal ) }+ [ 'TO' ] ( identifier | literal )
-'GIVING' { identifier [ 'ROUNDED' ] }+
-[ [ 'ON' ] 'SIZE' 'ERROR' statement-list ]
-[ 'NOT' [ 'ON' ] 'SIZE' 'ERROR' statement-list ]
-[ 'END-ADD' ]
-
-add-statement	::=	'ADD' ( 'CORRESPONDING' | 'CORR' ) identifier 'TO' identifier
-[ 'ROUNDED' ] [ [ 'ON' ] 'SIZE' 'ERROR' statement-list ]
-[ 'NOT' [ 'ON' ] 'SIZE' 'ERROR' statement-list ]
-[ 'END-ADD' ]
+accept-statement_2	::=	ACCEPT_KEYWORD identifier FROM_KEYWORD ( DATE_KEYWORD | DAY_KEYWORD | DAY_OF_WEEK_KEYWORD | TIME_KEYWORD )
 
 
 
 
-alter-statement	::=	'ALTER'
-{ procedure-name 'TO' [ 'PROCEED' 'TO' ] procedure-name }+
+add-statement ::= add-statement_1| add-statement_2 | add-statement_3
+add-statement_1	::=	ADD_KEYWORD { ( identifier | literal ) }+ TO_KEYWORD { identifier [ ROUNDED_KEYWORD ] }+
+[ [ ON_KEYWORD ] SIZE_KEYWORD ERROR_KEYWORD statement-list ]
+[ NOT_KEYWORD [ ON_KEYWORD ] SIZE_KEYWORD ERROR_KEYWORD statement-list ]
+[ END_ADD_KEYWORD ]
+
+add-statement_2	::=	ADD_KEYWORD { ( identifier | literal ) }+ [ TO_KEYWORD ] ( identifier | literal )
+GIVING_KEYWORD { identifier [ ROUNDED_KEYWORD ] }+
+[ [ ON_KEYWORD ] SIZE_KEYWORD ERROR_KEYWORD statement-list ]
+[ NOT_KEYWORD [ ON_KEYWORD ] SIZE_KEYWORD ERROR_KEYWORD statement-list ]
+[ END_ADD_KEYWORD ]
+
+add-statement_3	::=	ADD_KEYWORD ( CORRESPONDING_KEYWORD | CORR_KEYWORD ) identifier TO_KEYWORD identifier
+[ ROUNDED_KEYWORD ] [ [ ON_KEYWORD ] SIZE_KEYWORD ERROR_KEYWORD statement-list ]
+[ NOT_KEYWORD [ ON_KEYWORD ] SIZE_KEYWORD ERROR_KEYWORD statement-list ]
+[ END_ADD_KEYWORD ]
 
 
 
 
-call-statement	::=	'CALL' ( identifier | literal )
-[ 'USING' { ( [ [ 'BY' ] 'REFERENCE' ] { ( identifier | 'ADDRESS' 'OF' identifier | file-name ) }+ | [ 'BY' ] 'CONTENT' { ( [ 'LENGTH' 'OF' ] identifier | 'ADDRESS' 'OF' identifier | literal ) }+ ) }+ ]
-[ [ 'ON' ] 'OVERFLOW' statement-list ] [ 'END-CALL' ]
-
-call-statement	::=	'CALL' ( identifier | literal )
-[ 'USING' { ( [ [ 'BY' ] 'REFERENCE' ] { ( identifier | 'ADDRESS' 'OF' identifier | file-name ) }+ | [ 'BY' ] 'CONTENT' { ( [ 'LENGTH' 'OF' ] identifier | 'ADDRESS' 'OF' identifier | literal ) }+ ) }+ ]
-[ [ 'ON' ] 'EXCEPTION' statement-list ]
-[ 'NOT' [ 'ON' ] 'EXCEPTION' statement-list ] [ 'END-CALL' ]
+alter-statement	::=	ALTER_KEYWORD
+{ procedure-name TO_KEYWORD [ PROCEED_KEYWORD TO_KEYWORD ] procedure-name }+
 
 
 
 
-cancel-statement	::=	'CANCEL' { ( identifier | literal ) }+
+call-statement ::=call-statement_1|call-statement_2
+call-statement_1	::=	CALL_KEYWORD ( identifier | literal )
+[ USING_KEYWORD { ( [ [ BY_KEYWORD ] REFERENCE_KEYWORD ] { ( identifier | ADDRESS_KEYWORD OF_KEYWORD identifier | file-name ) }+ | [ BY_KEYWORD ] CONTENT_KEYWORD { ( [ LENGTH_KEYWORD OF_KEYWORD ] identifier | ADDRESS_KEYWORD OF_KEYWORD identifier | literal ) }+ ) }+ ]
+[ [ ON_KEYWORD ] OVERFLOW_KEYWORD statement-list ] [ END_CALL_KEYWORD ]
+
+call-statement_2	::=	CALL_KEYWORD ( identifier | literal )
+[ USING_KEYWORD { ( [ [ BY_KEYWORD ] REFERENCE_KEYWORD ] { ( identifier | ADDRESS_KEYWORD OF_KEYWORD identifier | file-name ) }+ | [ BY_KEYWORD ] CONTENT_KEYWORD { ( [ LENGTH_KEYWORD OF_KEYWORD ] identifier | ADDRESS_KEYWORD OF_KEYWORD identifier | literal ) }+ ) }+ ]
+[ [ ON_KEYWORD ] EXCEPTION_KEYWORD statement-list ]
+[ NOT_KEYWORD [ ON_KEYWORD ] EXCEPTION_KEYWORD statement-list ] [ END_CALL_KEYWORD ]
 
 
 
 
-close-statement	::=	'CLOSE'
-{ file-name [ ( ( 'REEL' | 'UNIT' ) [ ( [ 'FOR' ] 'REMOVAL' | [ 'WITH' ] 'NO' 'REWIND' ) ] | [ 'WITH' ] ( 'NO' 'REWIND' | 'LOCK' ) ) ] }+
-
-close-statement	::=	'CLOSE' { file-name [ [ 'WITH' ] 'LOCK' ] }+
+cancel-statement	::=	CANCEL_KEYWORD { ( identifier | literal ) }+
 
 
 
 
-compute-statement	::=	'COMPUTE' { identifier [ 'ROUNDED' ] }+ ( '=' | 'EQUAL' )
+close-statement ::= close-statement_1| close-statement_2
+close-statement_1	::=	CLOSE_KEYWORD
+{ file-name [ ( ( REEL_KEYWORD | UNIT_KEYWORD ) [ ( [ FOR_KEYWORD ] REMOVAL_KEYWORD | [ WITH_KEYWORD ] NO_KEYWORD REWIND_KEYWORD ) ] | [ WITH_KEYWORD ] ( NO_KEYWORD REWIND_KEYWORD | LOCK_KEYWORD ) ) ] }+
+
+close-statement_2	::=	CLOSE_KEYWORD { file-name [ [ WITH_KEYWORD ] LOCK_KEYWORD ] }+
+
+
+
+
+compute-statement	::=	COMPUTE_KEYWORD { identifier [ ROUNDED_KEYWORD ] }+ ( EQUALS_KEYWORD | EQUAL_KEYWORD )
 arithmetic-expression
-[ [ 'ON' ] 'SIZE' 'ERROR' statement-list ]
-[ 'NOT' [ 'ON' ] 'SIZE' 'ERROR' statement-list ]
-[ 'END-COMPUTE' ]
+[ [ ON_KEYWORD ] SIZE_KEYWORD ERROR_KEYWORD statement-list ]
+[ NOT_KEYWORD [ ON_KEYWORD ] SIZE_KEYWORD ERROR_KEYWORD statement-list ]
+[ END_COMPUTE_KEYWORD ]
 
 
 
 
-continue-statement	::=	'CONTINUE'
+continue-statement	::=	CONTINUE_KEYWORD
 
 
 
 
-delete-statement	::=	'DELETE' file-name [ 'RECORD' ]
-[ 'INVALID' [ 'KEY' ] statement-list ]
-[ 'NOT' 'INVALID' [ 'KEY' ] statement-list ]
-[ 'END-DELETE' ]
+delete-statement	::=	DELETE_KEYWORD file-name [ RECORD_KEYWORD ]
+[ INVALID_KEYWORD [ KEY_KEYWORD ] statement-list ]
+[ NOT_KEYWORD INVALID_KEYWORD [ KEY_KEYWORD ] statement-list ]
+[ END_DELETE_KEYWORD ]
 
 
 
 
-display-statement	::=	'DISPLAY' { ( identifier | literal ) }+
-[ 'UPON' ( mnemonic-name | environment-name ) ]
-[ [ 'WITH' ] 'NO' 'ADVANCING' ]
+display-statement	::=	DISPLAY_KEYWORD { ( identifier | literal ) }+
+[ UPON_KEYWORD ( mnemonic-name | environment-name ) ]
+[ [ WITH_KEYWORD ] NO_KEYWORD ADVANCING_KEYWORD ]
+
+
+
+divide-statement ::= divide-statement_1| divide-statement_2| divide-statement_3| divide-statement_4 | divide-statement_5
+divide-statement_1	::=	DIVIDE_KEYWORD ( identifier | literal ) INTO_KEYWORD { identifier [ ROUNDED_KEYWORD ] }+
+[ [ ON_KEYWORD ] SIZE_KEYWORD ERROR_KEYWORD statement-list ]
+[ NOT_KEYWORD [ ON_KEYWORD ] SIZE_KEYWORD ERROR_KEYWORD statement-list ]
+[ END_DIVIDE_KEYWORD ]
+
+divide-statement_2	::=	DIVIDE_KEYWORD ( identifier | literal ) INTO_KEYWORD ( identifier | literal )
+GIVING_KEYWORD { identifier [ ROUNDED_KEYWORD ] }+
+[ [ ON_KEYWORD ] SIZE_KEYWORD ERROR_KEYWORD statement-list ]
+[ NOT_KEYWORD [ ON_KEYWORD ] SIZE_KEYWORD ERROR_KEYWORD statement-list ]
+[ END_DIVIDE_KEYWORD ]
+
+divide-statement_3	::=	DIVIDE_KEYWORD ( identifier | literal ) BY_KEYWORD ( identifier | literal )
+GIVING_KEYWORD { identifier [ ROUNDED_KEYWORD ] }+
+[ [ ON_KEYWORD ] SIZE_KEYWORD ERROR_KEYWORD statement-list ]
+[ NOT_KEYWORD [ ON_KEYWORD ] SIZE_KEYWORD ERROR_KEYWORD statement-list ]
+[ END_DIVIDE_KEYWORD ]
+
+divide-statement_4	::=	DIVIDE_KEYWORD ( identifier | literal ) INTO_KEYWORD ( identifier | literal )
+GIVING_KEYWORD identifier [ ROUNDED_KEYWORD ] REMAINDER_KEYWORD identifier
+[ [ ON_KEYWORD ] SIZE_KEYWORD ERROR_KEYWORD statement-list ]
+[ NOT_KEYWORD [ ON_KEYWORD ] SIZE_KEYWORD ERROR_KEYWORD statement-list ]
+[ END_DIVIDE_KEYWORD ]
+
+divide-statement_5	::=	DIVIDE_KEYWORD ( identifier | literal ) BY_KEYWORD ( identifier | literal )
+GIVING_KEYWORD identifier [ ROUNDED_KEYWORD ] REMAINDER_KEYWORD identifier
+[ [ ON_KEYWORD ] SIZE_KEYWORD ERROR_KEYWORD statement-list ]
+[ NOT_KEYWORD [ ON_KEYWORD ] SIZE_KEYWORD ERROR_KEYWORD statement-list ]
+[ END_DIVIDE_KEYWORD ]
 
 
 
 
-divide-statement	::=	'DIVIDE' ( identifier | literal ) 'INTO' { identifier [ 'ROUNDED' ] }+
-[ [ 'ON' ] 'SIZE' 'ERROR' statement-list ]
-[ 'NOT' [ 'ON' ] 'SIZE' 'ERROR' statement-list ]
-[ 'END-DIVIDE' ]
-
-divide-statement	::=	'DIVIDE' ( identifier | literal ) 'INTO' ( identifier | literal )
-'GIVING' { identifier [ 'ROUNDED' ] }+
-[ [ 'ON' ] 'SIZE' 'ERROR' statement-list ]
-[ 'NOT' [ 'ON' ] 'SIZE' 'ERROR' statement-list ]
-[ 'END-DIVIDE' ]
-
-divide-statement	::=	'DIVIDE' ( identifier | literal ) 'BY' ( identifier | literal )
-'GIVING' { identifier [ 'ROUNDED' ] }+
-[ [ 'ON' ] 'SIZE' 'ERROR' statement-list ]
-[ 'NOT' [ 'ON' ] 'SIZE' 'ERROR' statement-list ]
-[ 'END-DIVIDE' ]
-
-divide-statement	::=	'DIVIDE' ( identifier | literal ) 'INTO' ( identifier | literal )
-'GIVING' identifier [ 'ROUNDED' ] 'REMAINDER' identifier
-[ [ 'ON' ] 'SIZE' 'ERROR' statement-list ]
-[ 'NOT' [ 'ON' ] 'SIZE' 'ERROR' statement-list ]
-[ 'END-DIVIDE' ]
-
-divide-statement	::=	'DIVIDE' ( identifier | literal ) 'BY' ( identifier | literal )
-'GIVING' identifier [ 'ROUNDED' ] 'REMAINDER' identifier
-[ [ 'ON' ] 'SIZE' 'ERROR' statement-list ]
-[ 'NOT' [ 'ON' ] 'SIZE' 'ERROR' statement-list ]
-[ 'END-DIVIDE' ]
+entry-statement	::=	ENTRY_KEYWORD literal [ USING_KEYWORD { data-name }+ ]
 
 
 
 
-entry-statement	::=	'ENTRY' literal [ 'USING' { data-name }+ ]
+evaluate-statement	::=	EVALUATE_KEYWORD ( identifier | literal | arithmetic-expression | condition | TRUE_KEYWORD | FALSE_KEYWORD ) { ALSO_KEYWORD ( identifier | literal | arithmetic-expression | condition | TRUE_KEYWORD | FALSE_KEYWORD ) }*
+{ { WHEN_KEYWORD evaluate-phrase { ALSO_KEYWORD evaluate-phrase }* }+ statement-list }+
+[ WHEN_KEYWORD OTHER_KEYWORD statement-list ] [ END_EVALUATE_KEYWORD ]
 
 
 
 
-evaluate-statement	::=	'EVALUATE' ( identifier | literal | arithmetic-expression | condition | 'TRUE' | 'FALSE' ) { 'ALSO' ( identifier | literal | arithmetic-expression | condition | 'TRUE' | 'FALSE' ) }*
-{ { 'WHEN' evaluate-phrase { 'ALSO' evaluate-phrase }* }+ statement-list }+
-[ 'WHEN' 'OTHER' statement-list ] [ 'END-EVALUATE' ]
+evaluate-phrase	::=	( ANY_KEYWORD | condition | TRUE_KEYWORD | FALSE_KEYWORD | [ NOT_KEYWORD ] ( identifier | literal | arithmetic-expression ) [ ( THROUGH_KEYWORD | THRU_KEYWORD ) ( identifier | literal | arithmetic-expression ) ] )
 
 
 
 
-evaluate-phrase	::=	( 'ANY' | condition | 'TRUE' | 'FALSE' | [ 'NOT' ] ( identifier | literal | arithmetic-expression ) [ ( 'THROUGH' | 'THRU' ) ( identifier | literal | arithmetic-expression ) ] )
+exit-statement	::=	EXIT_KEYWORD
 
 
 
 
-exit-statement	::=	'EXIT'
+exit-program-statement	::=	EXIT_KEYWORD PROGRAM_KEYWORD
 
 
 
 
-exit-program-statement	::=	'EXIT' 'PROGRAM'
+goback-statement	::=	GOBACK_KEYWORD
 
 
 
+go-to-statement ::= go-to-statement_1| go-to-statement_2 |go-to-statement_3
+go-to-statement_1	::=	GO_KEYWORD [ TO_KEYWORD ] procedure-name
 
-goback-statement	::=	'GOBACK'
+go-to-statement_2	::=	GO_KEYWORD [ TO_KEYWORD ] MORE_LABELS_KEYWORD
 
-
-
-
-go-to-statement	::=	'GO' [ 'TO' ] procedure-name
-
-go-to-statement	::=	'GO' [ 'TO' ] 'MORE-LABELS'
-
-go-to-statement	::=	'GO' [ 'TO' ] { procedure-name }+ 'DEPENDING' [ 'ON' ]
+go-to-statement_3	::=	GO_KEYWORD [ TO_KEYWORD ] { procedure-name }+ DEPENDING_KEYWORD [ ON_KEYWORD ]
 identifier
 
 
 
 
-altered-goto	::=	paragraph-name DOT 'GO' [ 'TO' ] DOT
+altered-goto	::=	paragraph-name DOT GO_KEYWORD [ TO_KEYWORD ] DOT
 
 
 
 
-if-statement	::=	'IF' condition [ 'THEN' ] ( { statement }+ | 'NEXT' 'SENTENCE' )
-[ 'ELSE' ( { statement }+ | 'NEXT' 'SENTENCE' ) ] [ 'END-IF' ]
+if-statement	::=	IF_KEYWORD condition [ THEN_KEYWORD ] ( { statement }+ | NEXT_KEYWORD SENTENCE_KEYWORD )
+[ ELSE_KEYWORD ( { statement }+ | NEXT_KEYWORD SENTENCE_KEYWORD ) ] [ END_IF_KEYWORD ]
 
 
 
 
-initialize-statement	::=	'INITIALIZE' { identifier }+
-[ 'REPLACING' { ( 'ALPHABETIC' | 'ALPHANUMERIC' | 'NUMERIC' | 'ALPHANUMERIC-EDITED' | 'NUMERIC-EDITED' | 'DBCS' | 'EGCS' ) [ 'DATA' ] 'BY' ( identifier | literal ) }+ ]
+initialize-statement	::=	INITIALIZE_KEYWORD { identifier }+
+[ REPLACING_KEYWORD { ( ALPHABETIC_KEYWORD | ALPHANUMERIC_KEYWORD | NUMERIC_KEYWORD | ALPHANUMERIC_EDITED_KEYWORD | NUMERIC_EDITED_KEYWORD | DBCS_KEYWORD | EGCS_KEYWORD ) [ DATA_KEYWORD ] BY_KEYWORD ( identifier | literal ) }+ ]
 
 
+inspect-statement ::= inspect-statement_1| inspect-statement_2| inspect-statement_3| inspect-statement_4
 
+inspect-statement_1	::=	INSPECT_KEYWORD identifier TALLYING_KEYWORD
+{ identifier FOR_KEYWORD { ( CHARACTERS_KEYWORD { before-after-phrase }* | ( ALL_KEYWORD | LEADING_KEYWORD ) { ( identifier | literal ) { before-after-phrase }* }+ ) }+ }+
 
-inspect-statement	::=	'INSPECT' identifier 'TALLYING'
-{ identifier 'FOR' { ( 'CHARACTERS' { before-after-phrase }* | ( 'ALL' | 'LEADING' ) { ( identifier | literal ) { before-after-phrase }* }+ ) }+ }+
-
-inspect-statement	::=	'INSPECT' identifier 'CONVERTING' ( identifier | literal ) 'TO'
+inspect-statement_2	::=	INSPECT_KEYWORD identifier CONVERTING_KEYWORD ( identifier | literal ) TO_KEYWORD
 ( identifier | literal ) { before-after-phrase }*
 
-inspect-statement	::=	'INSPECT' identifier 'TALLYING'
-{ identifier 'FOR' { ( 'CHARACTERS' { before-after-phrase }* | ( 'ALL' | 'LEADING' ) { ( identifier | literal ) { before-after-phrase }* }+ ) }+ }+ 'REPLACING'
-{ ( 'CHARACTERS' 'BY' ( identifier | literal ) { before-after-phrase }* | ( 'ALL' | 'LEADING' | 'FIRST' ) { ( identifier | literal ) 'BY' ( identifier | literal ) { before-after-phrase }* }+ ) }+
+inspect-statement_3	::=	INSPECT_KEYWORD identifier TALLYING_KEYWORD
+{ identifier FOR_KEYWORD { ( CHARACTERS_KEYWORD { before-after-phrase }* | ( ALL_KEYWORD | LEADING_KEYWORD ) { ( identifier | literal ) { before-after-phrase }* }+ ) }+ }+ REPLACING_KEYWORD
+{ ( CHARACTERS_KEYWORD BY_KEYWORD ( identifier | literal ) { before-after-phrase }* | ( ALL_KEYWORD | LEADING_KEYWORD | FIRST_KEYWORD ) { ( identifier | literal ) BY_KEYWORD ( identifier | literal ) { before-after-phrase }* }+ ) }+
 
-inspect-statement	::=	'INSPECT' identifier 'REPLACING'
-{ ( 'CHARACTERS' 'BY' ( identifier | literal ) { before-after-phrase }* | ( 'ALL' | 'LEADING' | 'FIRST' ) { ( identifier | literal ) 'BY' ( identifier | literal ) { before-after-phrase }* }+ ) }+
-
-
-
-
-before-after-phrase	::=	( 'BEFORE' | 'AFTER' ) [ 'INITIAL' ] ( identifier | literal )
+inspect-statement_4	::=	INSPECT_KEYWORD identifier REPLACING_KEYWORD
+{ ( CHARACTERS_KEYWORD BY_KEYWORD ( identifier | literal ) { before-after-phrase }* | ( ALL_KEYWORD | LEADING_KEYWORD | FIRST_KEYWORD ) { ( identifier | literal ) BY_KEYWORD ( identifier | literal ) { before-after-phrase }* }+ ) }+
 
 
 
 
-merge-statement	::=	'MERGE' file-name { [ 'ON' ] ( 'ASCENDING' | 'DESCENDING' ) [ 'KEY' ] { qualified-data-name }+ }+
-[ [ 'COLLATING' ] 'SEQUENCE' [ 'IS' ] alphabet-name ] 'USING' file-name { file-name }+
-( 'OUTPUT' 'PROCEDURE' [ 'IS' ] procedure-name [ ( 'THROUGH' | 'THRU' ) procedure-name ] | 'GIVING' { file-name }+ )
+before-after-phrase	::=	( BEFORE_KEYWORD | AFTER_KEYWORD ) [ INITIAL_KEYWORD ] ( identifier | literal )
 
 
 
 
-move-statement	::=	'MOVE' ( identifier | literal ) 'TO' { identifier }+
-
-move-statement	::=	'MOVE' ( 'CORRESPONDING' | 'CORR' ) identifier 'TO' { identifier }+
-
-
-
-
-multiply-statement	::=	'MULTIPLY' ( identifier | literal ) 'BY' { identifier [ 'ROUNDED' ] }+
-[ [ 'ON' ] 'SIZE' 'ERROR' statement-list ]
-[ 'NOT' [ 'ON' ] 'SIZE' 'ERROR' statement-list ]
-[ 'END-MULTIPLY' ]
-
-multiply-statement	::=	'MULTIPLY' ( identifier | literal ) 'BY' ( identifier | literal )
-'GIVING' { identifier [ 'ROUNDED' ] }+
-[ [ 'ON' ] 'SIZE' 'ERROR' statement-list ]
-[ 'NOT' [ 'ON' ] 'SIZE' 'ERROR' statement-list ]
-[ 'END-MULTIPLY' ]
+merge-statement	::=	MERGE_KEYWORD file-name { [ ON_KEYWORD ] ( ASCENDING_KEYWORD | DESCENDING_KEYWORD ) [ KEY_KEYWORD ] { qualified-data-name }+ }+
+[ [ COLLATING_KEYWORD ] SEQUENCE_KEYWORD [ IS_KEYWORD ] alphabet-name ] USING_KEYWORD file-name { file-name }+
+( OUTPUT_KEYWORD PROCEDURE_KEYWORD [ IS_KEYWORD ] procedure-name [ ( THROUGH_KEYWORD | THRU_KEYWORD ) procedure-name ] | GIVING_KEYWORD { file-name }+ )
 
 
 
 
-open-statement	::=	'OPEN' { ( 'INPUT' { file-name [ ( 'REVERSED' | [ 'WITH' ] 'NO' 'REWIND' ) ] }+ | 'OUTPUT' { file-name [ [ 'WITH' ] 'NO' 'REWIND' ] }+ | 'I-O' { file-name }+ | 'EXTEND' { file-name }+ ) }+
+move-statement ::= move-statement_1|move-statement_2
+move-statement_1	::=	MOVE_KEYWORD ( identifier | literal ) TO_KEYWORD { identifier }+
 
-open-statement	::=	'OPEN' { ( 'INPUT' { file-name }+ | 'OUTPUT' { file-name }+ | 'I-O' { file-name }+ | 'EXTEND' { file-name }+ ) }+
-
-
-
-
-perform-statement	::=	'PERFORM'
-( procedure-name [ ( 'THROUGH' | 'THRU' ) procedure-name ] | statement-list 'END-PERFORM' )
-
-perform-statement	::=	'PERFORM' ( procedure-name [ ( 'THROUGH' | 'THRU' ) procedure-name ] perform-varying-phrase perform-after-phrase | perform-varying-phrase statement-list 'END-PERFORM' )
-
-perform-statement	::=	'PERFORM' ( procedure-name [ ( 'THROUGH' | 'THRU' ) procedure-name ] ( identifier | integer ) 'TIMES' | ( identifier | integer ) 'TIMES' statement-list 'END-PERFORM' )
-
-perform-statement	::=	'PERFORM'
-( procedure-name [ ( 'THROUGH' | 'THRU' ) procedure-name ] perform-until-phrase | perform-until-phrase statement-list 'END-PERFORM' )
+move-statement_2	::=	MOVE_KEYWORD ( CORRESPONDING_KEYWORD | CORR_KEYWORD ) identifier TO_KEYWORD { identifier }+
 
 
 
 
-perform-until-phrase	::=	[ [ 'WITH' ] 'TEST' ( 'BEFORE' | 'AFTER' ) ] 'UNTIL' condition
+multiply-statement ::= multiply-statement_1| multiply-statement_2
+multiply-statement_1	::=	MULTIPLY_KEYWORD ( identifier | literal ) BY_KEYWORD { identifier [ ROUNDED_KEYWORD ] }+
+[ [ ON_KEYWORD ] SIZE_KEYWORD ERROR_KEYWORD statement-list ]
+[ NOT_KEYWORD [ ON_KEYWORD ] SIZE_KEYWORD ERROR_KEYWORD statement-list ]
+[ END_MULTIPLY_KEYWORD ]
+
+multiply-statement_2	::=	MULTIPLY_KEYWORD ( identifier | literal ) BY_KEYWORD ( identifier | literal )
+GIVING_KEYWORD { identifier [ ROUNDED_KEYWORD ] }+
+[ [ ON_KEYWORD ] SIZE_KEYWORD ERROR_KEYWORD statement-list ]
+[ NOT_KEYWORD [ ON_KEYWORD ] SIZE_KEYWORD ERROR_KEYWORD statement-list ]
+[ END_MULTIPLY_KEYWORD ]
 
 
 
 
-perform-varying-phrase	::=	[ [ 'WITH' ] 'TEST' ( 'BEFORE' | 'AFTER' ) ] 'VARYING' ( identifier | index-name ) 'FROM' ( identifier | index-name | literal ) 'BY' ( identifier | literal ) 'UNTIL'
+open-statement	::=(	OPEN_KEYWORD { ( INPUT_KEYWORD { file-name [ ( REVERSED_KEYWORD | [ WITH_KEYWORD ] NO_KEYWORD REWIND_KEYWORD ) ] }+ | OUTPUT_KEYWORD { file-name [ [ WITH_KEYWORD ] NO_KEYWORD REWIND_KEYWORD ] }+ | I_O_KEYWORD { file-name }+ | EXTEND_KEYWORD { file-name }+ ) }+)|
+	(OPEN_KEYWORD { ( INPUT_KEYWORD { file-name }+ | OUTPUT_KEYWORD { file-name }+ | I_O_KEYWORD { file-name }+ | EXTEND_KEYWORD { file-name }+ ) }+)
+
+
+
+
+perform-statement	::=PERFORM_KEYWORD (
+( procedure-name [ ( THROUGH_KEYWORD | THRU_KEYWORD ) procedure-name ] perform-varying-phrase perform-after-phrase | perform-varying-phrase statement-list END_PERFORM_KEYWORD )|
+( procedure-name [ ( THROUGH_KEYWORD | THRU_KEYWORD ) procedure-name ] | statement-list END_PERFORM_KEYWORD )|
+( procedure-name [ ( THROUGH_KEYWORD | THRU_KEYWORD ) procedure-name ] ( identifier | integer ) TIMES_KEYWORD | ( identifier | integer ) TIMES_KEYWORD statement-list END_PERFORM_KEYWORD )|
+( procedure-name [ ( THROUGH_KEYWORD | THRU_KEYWORD ) procedure-name ] perform-until-phrase | perform-until-phrase statement-list END_PERFORM_KEYWORD ))
+
+
+
+
+perform-until-phrase	::=	[ [ WITH_KEYWORD ] TEST_KEYWORD ( BEFORE_KEYWORD | AFTER_KEYWORD ) ] UNTIL_KEYWORD condition
+
+
+
+
+perform-varying-phrase	::=	[ [ WITH_KEYWORD ] TEST_KEYWORD ( BEFORE_KEYWORD | AFTER_KEYWORD ) ] VARYING_KEYWORD ( identifier | index-name ) FROM_KEYWORD ( identifier | index-name | literal ) BY_KEYWORD ( identifier | literal ) UNTIL_KEYWORD
 condition
 
 
 
 
-perform-after-phrase	::=	{ 'AFTER' ( identifier | index-name ) 'FROM' ( identifier | index-name | literal ) 'BY' ( identifier | literal ) 'UNTIL' condition }*
+perform-after-phrase	::=	{ AFTER_KEYWORD ( identifier | index-name ) FROM_KEYWORD ( identifier | index-name | literal ) BY_KEYWORD ( identifier | literal ) UNTIL_KEYWORD condition }*
 
 
 
 
-read-statement	::=	'READ' file-name [ 'NEXT' ] [ 'RECORD' ]
-[ 'INTO' identifier ]
-[ [ 'AT' ] 'END' statement-list ]
-[ 'NOT' [ 'AT' ] 'END' statement-list ] [ 'END-READ' ]
+read-statement ::= read-statement_1| read-statement_2
+read-statement_1	::=	READ_KEYWORD file-name [ NEXT_KEYWORD ] [ RECORD_KEYWORD ]
+[ INTO_KEYWORD identifier ]
+[ [ AT_KEYWORD ] END_KEYWORD statement-list ]
+[ NOT_KEYWORD [ AT_KEYWORD ] END_KEYWORD statement-list ] [ END_READ_KEYWORD ]
 
-read-statement	::=	'READ' file-name [ 'RECORD' ] [ 'INTO' identifier ]
-[ 'KEY' [ 'IS' ] qualified-data-name ]
-[ 'INVALID' [ 'KEY' ] statement-list ]
-[ 'NOT' 'INVALID' [ 'KEY' ] statement-list ] [ 'END-READ' ]
+read-statement_2	::=	READ_KEYWORD file-name [ RECORD_KEYWORD ] [ INTO_KEYWORD identifier ]
+[ KEY_KEYWORD [ IS_KEYWORD ] qualified-data-name ]
+[ INVALID_KEYWORD [ KEY_KEYWORD ] statement-list ]
+[ NOT_KEYWORD INVALID_KEYWORD [ KEY_KEYWORD ] statement-list ] [ END_READ_KEYWORD ]
 
 
 
 
-release-statement	::=	'RELEASE' record-name [ 'FROM' identifier ]
+release-statement	::=	RELEASE_KEYWORD record-name [ FROM_KEYWORD identifier ]
 
 
 
 
-return-statement	::=	'RETURN' file-name [ 'RECORD' ] [ 'INTO' identifier ]
-[ 'AT' ] 'END' statement-list
-[ 'NOT' [ 'AT' ] 'END' statement-list ] [ 'END-RETURN' ]
+return-statement	::=	RETURN_KEYWORD file-name [ RECORD_KEYWORD ] [ INTO_KEYWORD identifier ]
+[ AT_KEYWORD ] END_KEYWORD statement-list
+[ NOT_KEYWORD [ AT_KEYWORD ] END_KEYWORD statement-list ] [ END_RETURN_KEYWORD ]
 
 
 
 
-rewrite-statement	::=	'REWRITE' record-name [ 'FROM' identifier ]
-[ 'INVALID' [ 'KEY' ] statement-list ]
-[ 'NOT' 'INVALID' [ 'KEY' ] statement-list ]
-[ 'END-REWRITE' ]
+rewrite-statement	::=	REWRITE_KEYWORD record-name [ FROM_KEYWORD identifier ]
+[ INVALID_KEYWORD [ KEY_KEYWORD ] statement-list ]
+[ NOT_KEYWORD INVALID_KEYWORD [ KEY_KEYWORD ] statement-list ]
+[ END_REWRITE_KEYWORD ]
 
 
 
 
-search-statement	::=	'SEARCH' identifier [ 'VARYING' ( identifier | index-name ) ]
-[ [ 'AT' ] 'END' statement-list ]
-{ 'WHEN' condition ( statement-list | 'NEXT' 'SENTENCE' ) }+
-[ 'END-SEARCH' ]
+search-statement	::=	(SEARCH_KEYWORD identifier [ VARYING_KEYWORD ( identifier | index-name ) ]
+[ [ AT_KEYWORD ] END_KEYWORD statement-list ]
+{ WHEN_KEYWORD condition ( statement-list | NEXT_KEYWORD SENTENCE_KEYWORD ) }+
+[ END_SEARCH_KEYWORD ])|
+(SEARCH_KEYWORD ALL_KEYWORD identifier [ [ AT_KEYWORD ] END_KEYWORD statement-list ]
+WHEN_KEYWORD ( qualified-data-name [ IS_KEYWORD ] ( EQUAL_KEYWORD [ TO_KEYWORD ] | EQUALS_KEYWORD ) ( identifier | literal | arithmetic-expression ) | condition-name-reference )
+{ AND_KEYWORD ( qualified-data-name [ IS_KEYWORD ] ( EQUAL_KEYWORD [ TO_KEYWORD ] | EQUALS_KEYWORD ) ( identifier | literal | arithmetic-expression ) | condition-name-reference ) }*
+( statement-list | NEXT_KEYWORD SENTENCE_KEYWORD ) [ END_SEARCH_KEYWORD ])
 
-search-statement	::=	'SEARCH' 'ALL' identifier [ [ 'AT' ] 'END' statement-list ]
-'WHEN' ( qualified-data-name [ 'IS' ] ( 'EQUAL' [ 'TO' ] | '=' ) ( identifier | literal | arithmetic-expression ) | condition-name-reference )
-{ 'AND' ( qualified-data-name [ 'IS' ] ( 'EQUAL' [ 'TO' ] | '=' ) ( identifier | literal | arithmetic-expression ) | condition-name-reference ) }*
-( statement-list | 'NEXT' 'SENTENCE' ) [ 'END-SEARCH' ]
 
+set-statement ::= set-statement_1| set-statement_2| set-statement_3 | set-statement_4| set-statement_5
 
+set-statement_1	::=	SET_KEYWORD { ( index-name | identifier ) }+ TO_KEYWORD ( index-name | identifier | integer )
 
+set-statement_2	::=	SET_KEYWORD { index-name }+ ( UP_KEYWORD BY_KEYWORD | DOWN_KEYWORD BY_KEYWORD ) ( identifier | integer )
 
-set-statement	::=	'SET' { ( index-name | identifier ) }+ 'TO' ( index-name | identifier | integer )
+set-statement_3	::=	SET_KEYWORD { { mnemonic-name }+ TO_KEYWORD ( ON_KEYWORD | OFF_KEYWORD ) }+
 
-set-statement	::=	'SET' { index-name }+ ( 'UP' 'BY' | 'DOWN' 'BY' ) ( identifier | integer )
+set-statement_4	::=	SET_KEYWORD { condition-name-reference }+ TO_KEYWORD TRUE_KEYWORD
 
-set-statement	::=	'SET' { { mnemonic-name }+ 'TO' ( 'ON' | 'OFF' ) }+
+set-statement_5	::=	SET_KEYWORD { ( identifier | ADDRESS_KEYWORD OF_KEYWORD identifier ) }+
+TO_KEYWORD ( identifier | ADDRESS_KEYWORD OF_KEYWORD identifier | NULL_KEYWORD | NULLS_KEYWORD )
 
-set-statement	::=	'SET' { condition-name-reference }+ 'TO' 'TRUE'
 
-set-statement	::=	'SET' { ( identifier | 'ADDRESS' 'OF' identifier ) }+
-'TO' ( identifier | 'ADDRESS' 'OF' identifier | 'NULL' | 'NULLS' )
 
 
+sort-statement	::=	SORT_KEYWORD file-name { [ ON_KEYWORD ] ( ASCENDING_KEYWORD | DESCENDING_KEYWORD ) [ KEY_KEYWORD ] { qualified-data-name }+ }+
+[ [ WITH_KEYWORD ] DUPLICATES_KEYWORD [ IN_KEYWORD ] [ ORDER_KEYWORD ] ]
+[ [ COLLATING_KEYWORD ] SEQUENCE_KEYWORD [ IS_KEYWORD ] alphabet-name ]
+( USING_KEYWORD { file-name }+ | INPUT_KEYWORD PROCEDURE_KEYWORD [ IS_KEYWORD ] procedure-name [ ( THROUGH_KEYWORD | THRU_KEYWORD ) procedure-name ] )
+( GIVING_KEYWORD { file-name }+ | OUTPUT_KEYWORD PROCEDURE_KEYWORD [ IS_KEYWORD ] procedure-name [ ( THROUGH_KEYWORD | THRU_KEYWORD ) procedure-name ] )
 
 
-sort-statement	::=	'SORT' file-name { [ 'ON' ] ( 'ASCENDING' | 'DESCENDING' ) [ 'KEY' ] { qualified-data-name }+ }+
-[ [ 'WITH' ] 'DUPLICATES' [ 'IN' ] [ 'ORDER' ] ]
-[ [ 'COLLATING' ] 'SEQUENCE' [ 'IS' ] alphabet-name ]
-( 'USING' { file-name }+ | 'INPUT' 'PROCEDURE' [ 'IS' ] procedure-name [ ( 'THROUGH' | 'THRU' ) procedure-name ] )
-( 'GIVING' { file-name }+ | 'OUTPUT' 'PROCEDURE' [ 'IS' ] procedure-name [ ( 'THROUGH' | 'THRU' ) procedure-name ] )
 
 
+start-statement	::=	START_KEYWORD file-name
+[ KEY_KEYWORD [ IS_KEYWORD ] ( EQUAL_KEYWORD [ TO_KEYWORD ] | EQUALS_KEYWORD | GREATER_KEYWORD [ THAN_KEYWORD ] | GREATER_THAN_KEYWORD | NOT_KEYWORD LESS_KEYWORD [ THAN_KEYWORD ] | NOT_KEYWORD LESS_THAN_KEYWORD | GREATER_KEYWORD [ THAN_KEYWORD ] OR_KEYWORD EQUAL_KEYWORD [ TO_KEYWORD ] | GREATER_THAN_OR_EQUAL_KEYWORD ) qualified-data-name ]
+[ INVALID_KEYWORD [ KEY_KEYWORD ] statement-list ]
+[ NOT_KEYWORD INVALID_KEYWORD [ KEY_KEYWORD ] statement-list ] [ END_START_KEYWORD ]
 
 
-start-statement	::=	'START' file-name
-[ 'KEY' [ 'IS' ] ( 'EQUAL' [ 'TO' ] | '=' | 'GREATER' [ 'THAN' ] | '>' | 'NOT' 'LESS' [ 'THAN' ] | 'NOT' '<' | 'GREATER' [ 'THAN' ] 'OR' 'EQUAL' [ 'TO' ] | '>=' ) qualified-data-name ]
-[ 'INVALID' [ 'KEY' ] statement-list ]
-[ 'NOT' 'INVALID' [ 'KEY' ] statement-list ] [ 'END-START' ]
 
 
+stop-statement	::=	STOP_KEYWORD ( RUN_KEYWORD | literal )
 
 
-stop-statement	::=	'STOP' ( 'RUN' | literal )
 
 
+string-statement	::=	STRING_KEYWORD
+{ { ( identifier | literal ) }+ DELIMITED_KEYWORD [ BY_KEYWORD ] ( identifier | literal | SIZE_KEYWORD ) }+
+INTO_KEYWORD identifier [ [ WITH_KEYWORD ] POINTER_KEYWORD identifier ]
+[ [ ON_KEYWORD ] OVERFLOW_KEYWORD statement-list ]
+[ NOT_KEYWORD [ ON_KEYWORD ] OVERFLOW_KEYWORD statement-list ]
+[ END_STRING_KEYWORD ]
 
 
-string-statement	::=	'STRING'
-{ { ( identifier | literal ) }+ 'DELIMITED' [ 'BY' ] ( identifier | literal | 'SIZE' ) }+
-'INTO' identifier [ [ 'WITH' ] 'POINTER' identifier ]
-[ [ 'ON' ] 'OVERFLOW' statement-list ]
-[ 'NOT' [ 'ON' ] 'OVERFLOW' statement-list ]
-[ 'END-STRING' ]
 
 
+subtract-statement	::=	(SUBTRACT_KEYWORD { ( identifier | literal ) }+ FROM_KEYWORD
+{ identifier [ ROUNDED_KEYWORD ] }+
+[ [ ON_KEYWORD ] SIZE_KEYWORD ERROR_KEYWORD statement-list ]
+[ NOT_KEYWORD [ ON_KEYWORD ] SIZE_KEYWORD ERROR_KEYWORD statement-list ]
+[ END_SUBTRACT_KEYWORD ])|
 
+(SUBTRACT_KEYWORD { ( identifier | literal ) }+ FROM_KEYWORD ( identifier | literal )
+GIVING_KEYWORD { identifier [ ROUNDED_KEYWORD ] }+
+[ [ ON_KEYWORD ] SIZE_KEYWORD ERROR_KEYWORD statement-list ]
+[ NOT_KEYWORD [ ON_KEYWORD ] SIZE_KEYWORD ERROR_KEYWORD statement-list ]
+[ END_SUBTRACT_KEYWORD ])|
 
-subtract-statement	::=	'SUBTRACT' { ( identifier | literal ) }+ 'FROM'
-{ identifier [ 'ROUNDED' ] }+
-[ [ 'ON' ] 'SIZE' 'ERROR' statement-list ]
-[ 'NOT' [ 'ON' ] 'SIZE' 'ERROR' statement-list ]
-[ 'END-SUBTRACT' ]
+(SUBTRACT_KEYWORD ( CORRESPONDING_KEYWORD | CORR_KEYWORD ) identifier FROM_KEYWORD
+identifier [ ROUNDED_KEYWORD ]
+[ [ ON_KEYWORD ] SIZE_KEYWORD ERROR_KEYWORD statement-list ]
+[ NOT_KEYWORD [ ON_KEYWORD ] SIZE_KEYWORD ERROR_KEYWORD statement-list ]
+[ END_SUBTRACT_KEYWORD ])
 
-subtract-statement	::=	'SUBTRACT' { ( identifier | literal ) }+ 'FROM' ( identifier | literal )
-'GIVING' { identifier [ 'ROUNDED' ] }+
-[ [ 'ON' ] 'SIZE' 'ERROR' statement-list ]
-[ 'NOT' [ 'ON' ] 'SIZE' 'ERROR' statement-list ]
-[ 'END-SUBTRACT' ]
 
-subtract-statement	::=	'SUBTRACT' ( 'CORRESPONDING' | 'CORR' ) identifier 'FROM'
-identifier [ 'ROUNDED' ]
-[ [ 'ON' ] 'SIZE' 'ERROR' statement-list ]
-[ 'NOT' [ 'ON' ] 'SIZE' 'ERROR' statement-list ]
-[ 'END-SUBTRACT' ]
 
 
+unstring-statement	::=	UNSTRING_KEYWORD identifier
+[ DELIMITED_KEYWORD [ BY_KEYWORD ] [ ALL_KEYWORD ] ( identifier | literal ) { OR_KEYWORD [ ALL_KEYWORD ] ( identifier | literal ) }* ] INTO_KEYWORD
+{ identifier [ DELIMITER_KEYWORD [ IN_KEYWORD ] identifier ] [ COUNT_KEYWORD [ IN_KEYWORD ] identifier ] }+
+[ [ WITH_KEYWORD ] POINTER_KEYWORD identifier ] [ TALLYING_KEYWORD [ IN_KEYWORD ] identifier ]
+[ [ ON_KEYWORD ] OVERFLOW_KEYWORD statement-list ] [ NOT_KEYWORD [ ON_KEYWORD ] OVERFLOW_KEYWORD statement-list ]
+[ END_UNSTRING_KEYWORD ]
 
 
-unstring-statement	::=	'UNSTRING' identifier
-[ 'DELIMITED' [ 'BY' ] [ 'ALL' ] ( identifier | literal ) { 'OR' [ 'ALL' ] ( identifier | literal ) }* ] 'INTO'
-{ identifier [ 'DELIMITER' [ 'IN' ] identifier ] [ 'COUNT' [ 'IN' ] identifier ] }+
-[ [ 'WITH' ] 'POINTER' identifier ] [ 'TALLYING' [ 'IN' ] identifier ]
-[ [ 'ON' ] 'OVERFLOW' statement-list ] [ 'NOT' [ 'ON' ] 'OVERFLOW' statement-list ]
-[ 'END-UNSTRING' ]
 
+write-statement ::= write-statement_1| write-statement_2| write-statement_3
+write-statement_1	::=	WRITE_KEYWORD record-name [ FROM_KEYWORD identifier ]
+(  ( BEFORE_KEYWORD | AFTER_KEYWORD ) [ ADVANCING_KEYWORD ] ( ( identifier | integer ) [ ( LINE_KEYWORD | LINES_KEYWORD ) ] | mnemonic-name | PAGE_KEYWORD )  write-statement-phrase | [ INVALID_KEYWORD [ KEY_KEYWORD ] statement-list ] [ NOT_KEYWORD INVALID_KEYWORD [ KEY_KEYWORD ] statement-list ] ) [ END_WRITE_KEYWORD ]
 
+write-statement_2	::=	WRITE_KEYWORD record-name [ FROM_KEYWORD identifier ]
+[ INVALID_KEYWORD [ KEY_KEYWORD ] statement-list ]
+[ NOT_KEYWORD INVALID_KEYWORD [ KEY_KEYWORD ] statement-list ]
+[ END_WRITE_KEYWORD ]
 
+write-statement_3	::=	WRITE_KEYWORD record-name [ FROM_KEYWORD identifier ] [ END_WRITE_KEYWORD ]
 
-write-statement	::=	'WRITE' record-name [ 'FROM' identifier ]
-( [ ( 'BEFORE' | 'AFTER' ) [ 'ADVANCING' ] ( ( identifier | integer ) [ ( 'LINE' | 'LINES' ) ] | mnemonic-name | 'PAGE' ) ] write-statement-phrase | [ 'INVALID' [ 'KEY' ] statement-list ] [ 'NOT' 'INVALID' [ 'KEY' ] statement-list ] ) [ 'END-WRITE' ]
 
-write-statement	::=	'WRITE' record-name [ 'FROM' identifier ]
-[ 'INVALID' [ 'KEY' ] statement-list ]
-[ 'NOT' 'INVALID' [ 'KEY' ] statement-list ]
-[ 'END-WRITE' ]
 
-write-statement	::=	'WRITE' record-name [ 'FROM' identifier ] [ 'END-WRITE' ]
 
-
-
-
-write-statement-phrase	::=	[ [ 'AT' ] ( 'END-OF-PAGE' | 'EOP' ) statement-list ] [ 'NOT' [ 'AT' ] ( 'END-OF-PAGE' | 'EOP' ) statement-list ]
+write-statement-phrase	::=	[ [ AT_KEYWORD ] ( END_OF_PAGE_KEYWORD | EOP_KEYWORD ) statement-list ] [ NOT_KEYWORD [ AT_KEYWORD ] ( END_OF_PAGE_KEYWORD | EOP_KEYWORD ) statement-list ]
 
 
 
@@ -942,87 +1293,85 @@ compiler-directing-statement	::=	( basis-statement
 
 
 
-basis-statement	::=	[ sequence-number ] 'BASIS' ( basis-name | literal )
+basis-statement	::=	[ SEQUENCE-NUMBER ] BASIS_KEYWORD ( basis-name | literal )
 
 
 
 
-cbl-process-statement	::=	( 'CBL' | 'PROCESS' ) [ options-list ]
+cbl-process-statement	::=	( CBL_KEYWORD | PROCESS_KEYWORD ) [ OPTION_LIST ]
 
 
 
 
-control-cbl-statement	::=	( '*CONTROL' | ASTERISK_CBL ) { ( 'SOURCE' | 'NOSOURCE' | 'LIST' | 'NOLIST' | 'MAP' | 'NOMAP' ) }+ [ DOT ]
+control-cbl-statement	::=	( ASTERISK_CONTROL_KEYWORD | ASTERISK_CBL ) { ( SOURCE_KEYWORD | NOSOURCE_KEYWORD | LIST_KEYWORD | NOLIST_KEYWORD | MAP_KEYWORD | NOMAP_KEYWORD ) }+ [ DOT ]
 
 
 
 
-copy-statement	::=	'COPY' ( text-name | literal ) [ ( 'OF' | 'IN' ) ( library-name | literal ) ]
-[ 'SUPPRESS' ]
-[ 'REPLACING' { copy-operand 'BY' copy-operand }+ ] DOT
+copy-statement	::=	COPY_KEYWORD ( text-name | literal ) [ ( OF_KEYWORD | IN_KEYWORD ) ( library-name | literal ) ]
+[ SUPPRESS_KEYWORD ]
+[ REPLACING_KEYWORD { copy-operand BY_KEYWORD copy-operand }+ ] DOT
 
 
 
 
-delete-compiler-directing-statement	::=	[ sequence-number ] 'DELETE' sequence-number-field
+delete-compiler-directing-statement	::=	[ SEQUENCE-NUMBER ] DELETE_KEYWORD SEQUENCE-NUMBER_FIELD
 
 
 
 
-eject-statement	::=	'EJECT' [ DOT ]
+eject-statement	::=	EJECT_KEYWORD [ DOT ]
 
 
 
 
-enter-statement	::=	'ENTER' language-name [ routine-name ] DOT
+enter-statement	::=	ENTER_KEYWORD language-name [ routine-name ] DOT
 
 
 
 
-insert-statement	::=	[ sequence-number ] 'INSERT' sequence-number-field
+insert-statement	::=	[ SEQUENCE-NUMBER ] INSERT_KEYWORD SEQUENCE-NUMBER_FIELD
 
 
 
 
-ready-or-reset-trace-statement	::=	( 'READY' | 'RESET' ) 'TRACE' DOT
+ready-or-reset-trace-statement	::=	( READY_KEYWORD | RESET_KEYWORD ) TRACE_KEYWORD DOT
 
 
 
 
-replace-statement	::=	'REPLACE' { QUOTED_PSEUDO_TEXT 'BY' QUOTED_PSEUDO_TEXT }+ DOT
-
-replace-statement	::=	'REPLACE' 'OFF' DOT
+replace-statement	::=(	REPLACE_KEYWORD { QUOTED_PSEUDO_TEXT BY_KEYWORD QUOTED_PSEUDO_TEXT }+ DOT)|REPLACE_KEYWORD OFF_KEYWORD DOT
 
 
 
 
-service-label-statement	::=	'SERVICE' 'LABEL'
+service-label-statement	::=	SERVICE_KEYWORD LABEL_KEYWORD
 
 
 
 
-service-reload-statement	::=	'SERVICE' 'RELOAD' identifier
+service-reload-statement	::=	SERVICE_KEYWORD RELOAD_KEYWORD identifier
 
 
 
 
-skip1-2-3-statement	::=	( 'SKIP1' | 'SKIP2' | 'SKIP3' ) [ DOT ]
+skip1-2-3-statement	::=	( SKIP1_KEYWORD | SKIP2_KEYWORD | SKIP3_KEYWORD ) [ DOT ]
 
 
 
 
-title-statement	::=	'TITLE' literal [ DOT ]
+title-statement	::=	TITLE_KEYWORD literal [ DOT ]
 
 
 
+use-statement ::= use-statement_1| use-statement_2 |use-statement_3
+use-statement_1	::=	USE_KEYWORD [ GLOBAL_KEYWORD ] AFTER_KEYWORD [ STANDARD_KEYWORD ] ( EXCEPTION_KEYWORD | ERROR_KEYWORD ) PROCEDURE_KEYWORD
+[ ON_KEYWORD ] ( { file-name }+ | INPUT_KEYWORD | OUTPUT_KEYWORD | I_O_KEYWORD | EXTEND_KEYWORD )
 
-use-statement	::=	'USE' [ 'GLOBAL' ] 'AFTER' [ 'STANDARD' ] ( 'EXCEPTION' | 'ERROR' ) 'PROCEDURE'
-[ 'ON' ] ( { file-name }+ | 'INPUT' | 'OUTPUT' | 'I-O' | 'EXTEND' )
+use-statement_2::=	USE_KEYWORD [ GLOBAL_KEYWORD ] AFTER_KEYWORD [ STANDARD_KEYWORD ] [ ( BEGINNING_KEYWORD | ENDING_KEYWORD ) ]
+[ ( FILE_KEYWORD | REEL_KEYWORD | UNIT_KEYWORD ) ] LABEL_KEYWORD PROCEDURE_KEYWORD [ ON_KEYWORD ] ( { file-name }+ | INPUT_KEYWORD | OUTPUT_KEYWORD | I_O_KEYWORD | EXTEND_KEYWORD )
 
-use-statement	::=	'USE' [ 'GLOBAL' ] 'AFTER' [ 'STANDARD' ] [ ( 'BEGINNING' | 'ENDING' ) ]
-[ ( 'FILE' | 'REEL' | 'UNIT' ) ] 'LABEL' 'PROCEDURE' [ 'ON' ] ( { file-name }+ | 'INPUT' | 'OUTPUT' | 'I-O' | 'EXTEND' )
-
-use-statement	::=	'USE' [ 'FOR' ] 'DEGUGGING' [ 'ON' ] ( { procedure-name }+ | 'ALL' 'PROCEDURES' )
+use-statement_3	::=	USE_KEYWORD [ FOR_KEYWORD ] DEGUGGING_KEYWORD [ ON_KEYWORD ] ( { procedure-name }+ | ALL_KEYWORD PROCEDURES_KEYWORD )
 
 
 
@@ -1040,17 +1389,18 @@ combinable-condition	::=	( simple-condition
 
 
 
-simple-condition	::=	( class-condition
+simple-condition	::=	(
+ relation-condition
 | condition-name-condition
-| relation-condition
+| class-condition
 | sign-condition
 | switch-status-condition
-| '(' condition ')' )
+| LPAREN_KEYWORD condition RPAREN_KEYWORD )
 
 
 
 
-class-condition	::=	identifier [ 'IS' ] [ 'NOT' ] ( 'NUMERIC' | 'ALPHABETIC' | 'ALPHABETIC-LOWER' | 'ALPHABETIC-UPPER' | class-name | 'DBCS' | 'KANJI' )
+class-condition	::=	identifier [ IS_KEYWORD ] [ NOT_KEYWORD ] ( NUMERIC_KEYWORD | ALPHABETIC_KEYWORD | ALPHABETIC_LOWER_KEYWORD | ALPHABETIC_UPPER_KEYWORD | class-name | DBCS_KEYWORD | KANJI_KEYWORD )
 
 
 
@@ -1066,17 +1416,17 @@ arithmetic-expression
 
 
 
-relational-operator	::=	[ 'IS' ]
-( [ 'NOT' ] ( 'GREATER' [ 'THAN' ] | '>' | 'LESS' [ 'THAN' ] | '<' | 'EQUAL' [ 'TO' ] | '=' )
-| 'GREATER' [ 'THAN' ] 'OR' 'EQUAL' [ 'TO' ]
-| '>='
-| 'LESS' [ 'THAN' ] 'OR' 'EQUAL' [ 'TO' ]
-| '<' '=' )
+relational-operator	::=	[ IS_KEYWORD ]
+( [ NOT_KEYWORD ] ( GREATER_KEYWORD [ THAN_KEYWORD ] | GREATER_THAN_KEYWORD | LESS_KEYWORD [ THAN_KEYWORD ] | LESS_THAN_KEYWORD | EQUAL_KEYWORD [ TO_KEYWORD ] | EQUALS_KEYWORD )
+| GREATER_KEYWORD [ THAN_KEYWORD ] OR_KEYWORD EQUAL_KEYWORD [ TO_KEYWORD ]
+| GREATER_THAN_OR_EQUAL_KEYWORD
+| LESS_KEYWORD [ THAN_KEYWORD ] OR_KEYWORD EQUAL_KEYWORD [ TO_KEYWORD ]
+| LESS_THAN_KEYWORD EQUALS_KEYWORD )
 
 
 
 
-sign-condition	::=	arithmetic-expression [ 'IS' ] [ 'NOT' ] ( 'POSITIVE' | 'NEGATIVE' | 'ZERO' )
+sign-condition	::=	arithmetic-expression [ IS_KEYWORD ] [ NOT_KEYWORD ] ( POSITIVE_KEYWORD | NEGATIVE_KEYWORD | ZERO_KEYWORD )
 
 
 
@@ -1086,55 +1436,51 @@ switch-status-condition	::=	condition-name-reference
 
 
 
-negated-simple-conditions	::=	'NOT' condition
+negated-simple-conditions	::=	NOT_KEYWORD condition
 
 
+abbreviated-combined-relation-conditions ::= abbreviated-combined-relation-conditions_1| abbreviated-combined-relation-conditions_2| abbreviated-combined-relation-conditions_3
 
-
-abbreviated-combined-relation-conditions	::=	relation-condition
+abbreviated-combined-relation-conditions_1	::=	relation-condition
 abbreviation-rest
 
-abbreviated-combined-relation-conditions	::=	arithmetic-expression relational-operator
-'(' [ 'NOT' ] arithmetic-expression abbreviation-rest ')'
+abbreviated-combined-relation-conditions_2	::=	arithmetic-expression relational-operator
+LPAREN_KEYWORD [ NOT_KEYWORD ] arithmetic-expression abbreviation-rest RPAREN_KEYWORD
 
-abbreviated-combined-relation-conditions	::=	arithmetic-expression '(' [ 'NOT' ] relational-operator arithmetic-expression abbreviation-rest ')'
-
-
-
-
-abbreviation-rest	::=	{ ( 'AND' | 'OR' ) [ 'NOT' ] [ relational-operator ] abbreviation-leaf }+
+abbreviated-combined-relation-conditions_3	::=	arithmetic-expression LPAREN_KEYWORD [ NOT_KEYWORD ] relational-operator arithmetic-expression abbreviation-rest RPAREN_KEYWORD
 
 
 
 
-abbreviation-leaf	::=	( arithmetic-expression | '(' arithmetic-expression abbreviation-rest ')' )
+abbreviation-rest	::=	{ ( AND_KEYWORD | OR_KEYWORD ) [ NOT_KEYWORD ] [ relational-operator ] abbreviation-leaf }+
 
 
 
 
-combined-conditions	::=	combinable-condition { ( 'AND' | 'OR' ) combinable-condition }+
+abbreviation-leaf	::=	( arithmetic-expression | LPAREN_KEYWORD arithmetic-expression abbreviation-rest RPAREN_KEYWORD )
 
 
 
 
-procedure-name	::=	paragraph-name [ ( 'IN' | 'OF' ) section-name ]
-
-procedure-name	::=	section-name
+combined-conditions	::=	combinable-condition { ( AND_KEYWORD | OR_KEYWORD ) combinable-condition }+
 
 
 
 
-identifier	::=	qualified-data-name { '(' subscript ')' }*
-[ '(' leftmost-character-position ':' [ length ] ')' ]
-
-identifier	::=	'LINAGE-COUNTER' [ ( 'IN' | 'OF' ) file-name ]
+procedure-name	::=	(paragraph-name [ ( IN_KEYWORD | OF_KEYWORD ) section-name ])|section-name
 
 
 
 
-qualified-data-name	::=	data-name { ( 'IN' | 'OF' ) data-name }* [ ( 'IN' | 'OF' ) file-name ]
+identifier	::=	(qualified-data-name { LPAREN_KEYWORD subscript RPAREN_KEYWORD }*
+[ LPAREN_KEYWORD leftmost-character-position COLON_KEYWORD [ length ] RPAREN_KEYWORD ])|
+	(LINAGE_COUNTER_KEYWORD [ ( IN_KEYWORD | OF_KEYWORD ) file-name ])
 
-qualified-data-name	::=	special-register
+
+
+
+qualified-data-name	::=	(data-name { ( IN_KEYWORD | OF_KEYWORD ) data-name }* [ ( IN_KEYWORD | OF_KEYWORD ) file-name ])|	special-register
+
 
 
 
@@ -1149,80 +1495,80 @@ leftmost-character-position	::=	arithmetic-expression
 
 
 
-condition-name-reference	::=	condition-name { ( 'IN' | 'OF' ) data-name }*
-[ ( 'IN' | 'OF' ) file-name ] { '(' subscript ')' }*
+condition-name-reference	::=	(condition-name { ( IN_KEYWORD | OF_KEYWORD ) data-name }*
+[ ( IN_KEYWORD | OF_KEYWORD ) file-name ] { LPAREN_KEYWORD subscript RPAREN_KEYWORD }*)|
 
-condition-name-reference	::=	condition-name { ( 'IN' | 'OF' ) mnemonic-name }*
-
-
-
-
-subscript	::=	{ ( integer | qualified-data-name [ ( '+' | '-' ) integer ] | index-name [ ( '+' | '-' ) integer ] ) }+
+(condition-name { ( IN_KEYWORD | OF_KEYWORD ) mnemonic-name }*)
 
 
 
 
-arithmetic-expression	::=	times-div { ( '+' | '-' ) times-div }*
+subscript	::=	{ ( integer | qualified-data-name [ ( PLUS_KEYWORD | MINUS_KEYWORD ) integer ] | index-name [ ( PLUS_KEYWORD | MINUS_KEYWORD ) integer ] ) }+
 
 
 
 
-times-div	::=	power { ( '*' | '/' ) power }*
+arithmetic-expression	::=	times-div { ( PLUS_KEYWORD | MINUS_KEYWORD ) times-div }*
 
 
 
 
-power	::=	[ ( '+' | '-' ) ] basis { '**' basis }*
+times-div	::=	power { ( ASTERISK_KEYWORD | SLASH_KEYWORD ) power }*
 
 
 
 
-basis	::=	( identifier | literal | '(' arithmetic-expression ')' )
+power	::=	[ ( PLUS_KEYWORD | MINUS_KEYWORD ) ] basis { DOUBLE_ASTERISK_KEYWORD basis }*
 
 
 
 
-copy-operand	::=	( QUOTED_PSEUDO_TEXT | identifier | literal | cobol-word )
+basis	::=	( identifier | literal | LPAREN_KEYWORD arithmetic-expression RPAREN_KEYWORD )
 
 
 
 
-mode	::=	( 'F' | 'V' | 'U' | 'S' )
+copy-operand	::=	( QUOTED_PSEUDO_TEXT | identifier | literal | COBOL_WORD )
 
 
 
 
-alphabet-name	::=	ALPHABETIC_USER_DEFINED_WORD
+mode	::=	( MODE_F_KEYWORD | MODE_V_KEYWORD | MODE_U_KEYWORD | MODE_S_KEYWORD )
 
 
 
 
-class-name	::=	ALPHABETIC_USER_DEFINED_WORD
+alphabet-name	::=	USER_DEFINED_WORD
 
 
 
 
-condition-name	::=	ALPHABETIC_USER_DEFINED_WORD
+class-name	::=	USER_DEFINED_WORD
 
 
 
 
-data-name	::=	ALPHABETIC_USER_DEFINED_WORD
+condition-name	::=	USER_DEFINED_WORD
 
 
 
 
-file-name	::=	ALPHABETIC_USER_DEFINED_WORD
+data-name	::=	USER_DEFINED_WORD
 
 
 
 
-index-name	::=	ALPHABETIC_USER_DEFINED_WORD
+file-name	::=	USER_DEFINED_WORD
 
 
 
 
-mnemonic-name	::=	ALPHABETIC_USER_DEFINED_WORD
+index-name	::=	USER_DEFINED_WORD
+
+
+
+
+mnemonic-name	::=	USER_DEFINED_WORD
 
 
 
@@ -1232,12 +1578,12 @@ record-name	::=	qualified-data-name
 
 
 
-routine-name	::=	ALPHABETIC_USER_DEFINED_WORD
+routine-name	::=	USER_DEFINED_WORD
 
 
 
 
-symbolic-character	::=	ALPHABETIC_USER_DEFINED_WORD
+symbolic-character	::=	USER_DEFINED_WORD
 
 
 
@@ -1291,14 +1637,13 @@ basis-name	::=	program-name
 
 
 
-
-figurative-constant	::=	( 'ZERO' | 'ZEROS' | 'ZEROES'
-| 'SPACE' | 'SPACES'
-| 'HIGH-VALUE' | 'HIGH-VALUES'
-| 'LOW-VALUE' | 'LOW-VALUES'
-| 'QUOTE' | 'QUOTES'
-| 'ALL' literal
-| 'NULL' | 'NULLS' )
+figurative-constant	::=	( ZERO_KEYWORD | ZEROS_KEYWORD | ZEROES_KEYWORD
+| SPACE_KEYWORD | SPACES_KEYWORD
+| HIGH_VALUE_KEYWORD | HIGH_VALUES_KEYWORD
+| LOW_VALUE_KEYWORD | LOW_VALUES_KEYWORD
+| QUOTE_KEYWORD | QUOTES_KEYWORD
+| ALL_KEYWORD literal
+| NULL_KEYWORD | NULLS_KEYWORD )
 
 
 
@@ -1308,18 +1653,18 @@ literal	::=	( nonnumeric | numeric | dbcs | figurative-constant )
 
 
 
-special-register	::=	( 'ADDRESS' 'OF' data-name
-| 'DEBUG-ITEM'
-| 'LENGTH' 'OF' identifier
-| 'RETURN-CODE'
-| 'SHIFT-OUT'
-| 'SHIFT-IN'
-| 'SORT-CONTROL'
-| 'SORT-CORE-SIZE'
-| 'SORT-FILE-SIZE'
-| 'SORT-MESSAGE'
-| 'SORT-MODE-SIZE'
-| 'SORT-RETURN'
-| 'TALLY'
-| 'WHEN-COMPILED' )
+special-register	::=	( ADDRESS_KEYWORD OF_KEYWORD data-name
+| DEBUG_ITEM_KEYWORD
+| LENGTH_KEYWORD OF_KEYWORD identifier
+| RETURN_CODE_KEYWORD
+| SHIFT_OUT_KEYWORD
+| SHIFT_IN_KEYWORD
+| SORT_CONTROL_KEYWORD
+| SORT_CORE_SIZE_KEYWORD
+| SORT_FILE_SIZE_KEYWORD
+| SORT_MESSAGE_KEYWORD
+| SORT_MODE_SIZE_KEYWORD
+| SORT_RETURN_KEYWORD
+| TALLY_KEYWORD
+| WHEN_COMPILED_KEYWORD )
 

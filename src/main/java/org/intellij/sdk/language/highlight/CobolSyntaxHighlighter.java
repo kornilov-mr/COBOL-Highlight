@@ -19,7 +19,9 @@ import static com.intellij.openapi.editor.colors.TextAttributesKey.createTextAtt
 
 public class CobolSyntaxHighlighter extends SyntaxHighlighterBase {
 
+    public static final TextAttributesKey LITERAL = createTextAttributesKey("LITERAL", DefaultLanguageHighlighterColors.CONSTANT);
     public static final TextAttributesKey KEYWORD = createTextAttributesKey("KEYWORD", DefaultLanguageHighlighterColors.KEYWORD);
+    public static final TextAttributesKey VARIABLE = createTextAttributesKey("VARIABLE", DefaultLanguageHighlighterColors.LOCAL_VARIABLE);
     public static final TextAttributesKey USER_DEFINED_WORD = createTextAttributesKey("KEYWORD", DefaultLanguageHighlighterColors.STRING);
     public static final TextAttributesKey COBOL_WORD = createTextAttributesKey("KEYWORD", DefaultLanguageHighlighterColors.STRING);
     public static final TextAttributesKey PICTURE_STRING = createTextAttributesKey("PICTURE_STRING", DefaultLanguageHighlighterColors.INSTANCE_FIELD);
@@ -28,6 +30,8 @@ public class CobolSyntaxHighlighter extends SyntaxHighlighterBase {
             createTextAttributesKey("SIMPLE_BAD_CHARACTER", HighlighterColors.BAD_CHARACTER);
 
     private static final TextAttributesKey[] KEYWORDS = new TextAttributesKey[]{KEYWORD};
+    private static final TextAttributesKey[] LITERALS = new TextAttributesKey[]{LITERAL};
+    private static final TextAttributesKey[] VARIABLES = new TextAttributesKey[]{VARIABLE};
     private static final TextAttributesKey[] WORDS = new TextAttributesKey[]{USER_DEFINED_WORD,COBOL_WORD};
     private static final TextAttributesKey[] PICTURE_STRINGS = new TextAttributesKey[]{PICTURE_STRING};
     private static final TextAttributesKey[] LEVELS = new TextAttributesKey[]{LEVEL};
@@ -62,8 +66,14 @@ public class CobolSyntaxHighlighter extends SyntaxHighlighterBase {
 
     @Override
     public TextAttributesKey @NotNull [] getTokenHighlights(IElementType tokenType) {
+        if (tokenType.equals(CobolTypes.NONNUMERIC)) {
+            return LITERALS;
+        }
         if (keywordTokens.contains(tokenType)) {
             return KEYWORDS;
+        }
+        if (tokenType.equals(CobolTypes.IDENTIFIER)){
+            return VARIABLES;
         }
         if (tokenType.equals(CobolTypes.USER_DEFINED_WORD)){
             return WORDS;

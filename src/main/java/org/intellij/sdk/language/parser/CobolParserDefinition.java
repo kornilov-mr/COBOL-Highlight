@@ -17,7 +17,7 @@ import org.intellij.sdk.language.file.CobolFile;
 import org.intellij.sdk.language.psi.CobolTypes;
 import org.jetbrains.annotations.NotNull;
 
-final class CobolParserDefinition implements ParserDefinition {
+public final class CobolParserDefinition implements ParserDefinition {
 
     public static final IFileElementType FILE = new IFileElementType(CobolLanguage.INSTANCE);
 

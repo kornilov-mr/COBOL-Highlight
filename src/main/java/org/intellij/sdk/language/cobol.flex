@@ -18,36 +18,31 @@ import com.intellij.psi.TokenType;
 
     public void setIsWithIndent(boolean value) {
       this.isWithIndent = value;
-      System.out.println(isWithIndent);
     }
 %}
 
-cobol_word = [A-Za-z0-9]+ ([\-]+ [A-Za-z0-9]+)*
+cobol_word =[A-Za-z0-9]+([\-]+[A-Za-z0-9]+)*
 
-integer = [0]* [1-9] [0-9]*
+integer = [0]*[1-9][0-9]*
 level_number =
- ( [0]? [1-9]
- | [1-4] [0-9]
- | "66"
- | "77"
- | "88" )
-hexdigits = [0-9A-Fa-f]+
+ ([0]?[1-9]|[1-4][0-9]|"66"|"77"|"88")
+hexdigits=[0-9A-Fa-f]+
 nonnumeric =
- ( [\"] (~[\"] | [\"] [\"])* [\"]
- | [\'] (~[\'] | [\'] [\'])* [\']
- | [Xx] [\"] {hexdigits} [\"]
- | [Xx] [\'] {hexdigits} [\'] )
-numeric = [\+\-]? ([0-9]* [\.] [0-9]+ | [0-9]+)
+ ([\"]([^\"]|[\"][\"])*[\"]|
+ [\']([^\']|[\'][\'])*[\']|
+ [Xx][\"]{hexdigits}[\"]|
+ [Xx][\']{hexdigits}[\'])
+numeric = [\+\-]?([0-9]*[\.][0-9]+|[0-9]+)
 currency = ~[0-9ABCDPRSVXZa-z\*\+\-\/\,\.\;\(\)\=\'\"\ \n]
-picchar =( [ABEGPSVXZabegpsvxz90\+\-\*\$]| "CR"| "DB" )
-repeat = "(" [0-9]+ ")"
+picchar =([ABEGPSVXZabegpsvxz90\+\-\*\$]|"CR"|"DB")
+repeat = "("[0-9]+")"
 punctuation = [\/\,\.\:]
 picture_string = {currency}? ({picchar}+ {repeat}?)+ ({punctuation} ({picchar}+ {repeat}?)+)*
 
 user_defined_word = {cobol_word}
 system_name = {cobol_word}
 
-priority_number = [0-9] [0-9]
+priority_number = [0-9][0-9]
 quoted_pseudo_text = "==" ~[\=]* "=="
 zero = [0]+
 
@@ -160,18 +155,18 @@ WHITE_SPACE=[\ \n\t\f]
     "ZEROES" { return CobolTypes.ZEROES_KEYWORD; }
     "ZEROS" { return CobolTypes.ZEROS_KEYWORD; }
     "ZERO" { return CobolTypes.ZERO_KEYWORD; }
-     "'"                                   {  return TokenType.WHITE_SPACE; }
      "."                                   { return CobolTypes.DOT; }
      ^[0-9]{2}                             {  return TokenType.WHITE_SPACE; }
      {HORIZONTAL_SPACE}+                   { return TokenType.WHITE_SPACE; }
      {WHITE_SPACE}                         { return TokenType.WHITE_SPACE; }
      {CRLF}                                { return TokenType.WHITE_SPACE; }
+     {nonnumeric}                           {return CobolTypes.NONNUMERIC; }
      {numeric}                             {return CobolTypes.NUMERIC; }
      {user_defined_word}                   { return CobolTypes.USER_DEFINED_WORD; }
 
 }
 <IN_PICTURE>{
-    {picture_string}                       { yybegin(IN_SECTION); System.out.println("change to IN SECTION"); return CobolTypes.PICTURE_STRING; }
+    {picture_string}                       { yybegin(IN_SECTION);  return CobolTypes.PICTURE_STRING; }
 }
 <IN_SECTION>{
     "PICTURE"                              { yybegin(IN_PICTURE); return CobolTypes.PICTURE_KEYWORD; }

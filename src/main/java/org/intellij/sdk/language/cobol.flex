@@ -71,7 +71,7 @@ WHITE_SPACE=[\ \n\t\f]
                                                     }else{
                                                     yybegin(GENERAL);
                                                     }
-                                                System.out.println("changed to IGNORE_INDENT");return CobolTypes.DOT; }
+                                                return CobolTypes.DOT; }
 
 }
 <WAITING_FOR_PROGRAME_NAME>{
@@ -81,7 +81,7 @@ WHITE_SPACE=[\ \n\t\f]
 
 }
 <IGNORE_INDENT> {
-    [0-9]{2}                                { yybegin(GENERAL);System.out.println("skipped indent, changed to YYINITIAL"); return TokenType.WHITE_SPACE; }
+    [0-9]{2}                                { yybegin(GENERAL); return TokenType.WHITE_SPACE; }
     [^]                                     { yypushback(1); yybegin(GENERAL); }
 }
 <IN_PROCIGURE>{
@@ -160,30 +160,30 @@ WHITE_SPACE=[\ \n\t\f]
     "ZEROES" { return CobolTypes.ZEROES_KEYWORD; }
     "ZEROS" { return CobolTypes.ZEROS_KEYWORD; }
     "ZERO" { return CobolTypes.ZERO_KEYWORD; }
-     "'"                                    {  return TokenType.WHITE_SPACE; }
-     "."                                     { return CobolTypes.DOT; }
-     ^[0-9]{2}                                {  return TokenType.WHITE_SPACE; }
-     {HORIZONTAL_SPACE}+                     { return TokenType.WHITE_SPACE; }
-     {WHITE_SPACE}                           { return TokenType.WHITE_SPACE; }
-     {CRLF}                                  { return TokenType.WHITE_SPACE; }
-     {numeric}                           {return CobolTypes.NUMERIC; }
-     {user_defined_word}                     { return CobolTypes.USER_DEFINED_WORD; }
+     "'"                                   {  return TokenType.WHITE_SPACE; }
+     "."                                   { return CobolTypes.DOT; }
+     ^[0-9]{2}                             {  return TokenType.WHITE_SPACE; }
+     {HORIZONTAL_SPACE}+                   { return TokenType.WHITE_SPACE; }
+     {WHITE_SPACE}                         { return TokenType.WHITE_SPACE; }
+     {CRLF}                                { return TokenType.WHITE_SPACE; }
+     {numeric}                             {return CobolTypes.NUMERIC; }
+     {user_defined_word}                   { return CobolTypes.USER_DEFINED_WORD; }
 
 }
 <IN_PICTURE>{
-    {picture_string}                           { yybegin(IN_SECTION); System.out.println("change to IN SECTION"); return CobolTypes.PICTURE_STRING; }
+    {picture_string}                       { yybegin(IN_SECTION); System.out.println("change to IN SECTION"); return CobolTypes.PICTURE_STRING; }
 }
 <IN_SECTION>{
-    "PICTURE"                                  { yybegin(IN_PICTURE); return CobolTypes.PICTURE_KEYWORD; }
-    "PIC"                                      { yybegin(IN_PICTURE); System.out.println("change to IN PICTURE"); return CobolTypes.PIC_KEYWORD; }
-    "VALUE"                                    { return CobolTypes.VALUE_KEYWORD; }
-    {numeric}                           {return CobolTypes.NUMERIC; }
+    "PICTURE"                              { yybegin(IN_PICTURE); return CobolTypes.PICTURE_KEYWORD; }
+    "PIC"                                  { yybegin(IN_PICTURE); return CobolTypes.PIC_KEYWORD; }
+    "VALUE"                                { return CobolTypes.VALUE_KEYWORD; }
+    {numeric}                              {return CobolTypes.NUMERIC; }
     {nonnumeric}                           {return CobolTypes.NONNUMERIC; }
-    {user_defined_word}             {return CobolTypes.USER_DEFINED_WORD;}
+    {user_defined_word}                    {return CobolTypes.USER_DEFINED_WORD;}
 }
 <YYINITIAL>{
-    ^[0-9]{2}                  {setIsWithIndent(true);yybegin(GENERAL);System.out.println("skipped first indent"); return TokenType.WHITE_SPACE;}
-    [^]                        { yypushback(1); yybegin(GENERAL);System.out.println("To General"); }
+    ^[0-9]{2}                  {setIsWithIndent(true);yybegin(GENERAL); return TokenType.WHITE_SPACE;}
+    [^]                        { yypushback(1); yybegin(GENERAL); }
 
 }
 <GENERAL>{
@@ -248,7 +248,7 @@ WHITE_SPACE=[\ \n\t\f]
     "END-STRING" { return CobolTypes.END_STRING_KEYWORD; }
     "LOW-VALUES" { return CobolTypes.LOW_VALUES_KEYWORD; }
     "PROCEDURES" { yybegin(IN_PROCIGURE); return CobolTypes.PROCEDURES_KEYWORD; }
-    "PROGRAM-ID" { yybegin(WAITING_FOR_PROGRAME_NAME); System.out.println("Change to waiting for name"); return CobolTypes.PROGRAM_ID_KEYWORD; }
+    "PROGRAM-ID" { yybegin(WAITING_FOR_PROGRAME_NAME);  return CobolTypes.PROGRAM_ID_KEYWORD; }
     "SEQUENTIAL" { return CobolTypes.SEQUENTIAL_KEYWORD; }
     "SORT-MERGE" { return CobolTypes.SORT_MERGE_KEYWORD; }
     "STANDARD-1" { return CobolTypes.STANDARD_1_KEYWORD; }
@@ -476,16 +476,16 @@ WHITE_SPACE=[\ \n\t\f]
     "U" { return CobolTypes.MODE_U_KEYWORD; }
     "V" { return CobolTypes.MODE_V_KEYWORD; }
 
-    {level_number}                           { yybegin(IN_SECTION); System.out.println("translating in Section state") ;return CobolTypes.LEVEL_NUMBER; }
+    {level_number}                           { yybegin(IN_SECTION);  return CobolTypes.LEVEL_NUMBER; }
 
 
-    {cobol_word}                           {  return CobolTypes.COBOL_WORD; }
-    {integer}                           {  return CobolTypes.INTEGER; }
-    {nonnumeric}                           {  return CobolTypes.NONNUMERIC; }
-    {numeric}                           {return CobolTypes.NUMERIC; }
-    {priority_number}                           {  return CobolTypes.PRIORITY_NUMBER; }
-    {quoted_pseudo_text}                           {  return CobolTypes.QUOTED_PSEUDO_TEXT; }
-    {zero}                           {  return CobolTypes.ZERO; }
+    {cobol_word}                             {  return CobolTypes.COBOL_WORD; }
+    {integer}                                {  return CobolTypes.INTEGER; }
+    {nonnumeric}                             {  return CobolTypes.NONNUMERIC; }
+    {numeric}                                {return CobolTypes.NUMERIC; }
+    {priority_number}                        {  return CobolTypes.PRIORITY_NUMBER; }
+    {quoted_pseudo_text}                     {  return CobolTypes.QUOTED_PSEUDO_TEXT; }
+    {zero}                                   {  return CobolTypes.ZERO; }
 
 }
 

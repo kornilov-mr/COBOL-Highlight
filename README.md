@@ -12,11 +12,12 @@ gradle task runIde
 ```
 
 ## Showcase
-![img.png](src/main/resources/readme/img.png)
+![parser_show_case_img.png](src/main/resources/readme/parser_show_case_img.png)
+## Tests
+There are 4 Cobol programs I tests the highlighter on with and without numbers indent
+* [test1.cobol](src/test/resources/Testfiles/cobolTestCase1/ParsingTestData.cobol)
+* [test2.cobol](src/test/resources/Testfiles/cobolTestCase2/ParsingTestData.cobol)
+* [test3.cobol](src/test/resources/Testfiles/cobolTestCase3/ParsingTestData.cobol)
+* [test4.cobol](src/test/resources/Testfiles/cobolTestCase4/ParsingTestData.cobol)
 
-## Test files
-There are 4 Cobol programs i tests the highlighter on with and without numbers indent
-* [test1.cobol](src/main/resources/Testfiles/test1.cobol)
-* [test2.cobol](src/main/resources/Testfiles/test2.cobol)
-* [test3.cobol](src/main/resources/Testfiles/test3.cobol)
-* [test4.cobol](src/main/resources/Testfiles/test4.cobol)
+Ensuring that the files got properly parsed 

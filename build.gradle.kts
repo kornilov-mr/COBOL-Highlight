@@ -19,8 +19,7 @@ dependencies {
     intellijPlatform {
         intellijIdea("2025.2.4")
         testFramework(org.jetbrains.intellij.platform.gradle.TestFrameworkType.Platform)
-
-
+        testImplementation("junit:junit:4.13.2")
         // Add plugin dependencies for compilation here, example:
         // bundledPlugin("com.intellij.java")
     }
